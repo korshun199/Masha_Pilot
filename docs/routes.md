@@ -1,0 +1,1386 @@
+# Предварительное распределение событий по новому интерфейсу
+
+Исходники: `a2654e2c2e207b174135269d37fbb3e2750f3cda`; записей: 1335.
+
+Распределение автоматически предложено по пути и имени элемента. Одна подписка не равна одной функции; многие записи — служебные, условные, сторонние или примеры. Это не доказательство доступности и не полный перечень динамических действий. Каждую функцию нужно проверить и вручную подтвердить маршрут.
+
+
+## Библиотеки: разобрать принадлежность: 115
+
+- lnkButton: `ExtLibs/Controls/BackstageView/BackstageView.cs:254` — `Click`; Код библиотеки или вспомогательного проекта.
+- lnkButton: `ExtLibs/Controls/BackstageView/BackstageView.cs:255` — `DoubleClick`; Код библиотеки или вспомогательного проекта.
+- CMB_coordsystem: `ExtLibs/Controls/Coords.Designer.cs:47` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- linklbl: `ExtLibs/Controls/CustomMessageBox.cs:175` — `Click`; Код библиотеки или вспомогательного проекта.
+- but: `ExtLibs/Controls/CustomMessageBox.cs:311` — `Click`; Код библиотеки или вспомогательного проекта.
+- butyes: `ExtLibs/Controls/CustomMessageBox.cs:329` — `Click`; Код библиотеки или вспомогательного проекта.
+- butno: `ExtLibs/Controls/CustomMessageBox.cs:341` — `Click`; Код библиотеки или вспомогательного проекта.
+- butok: `ExtLibs/Controls/CustomMessageBox.cs:359` — `Click`; Код библиотеки или вспомогательного проекта.
+- butcancel: `ExtLibs/Controls/CustomMessageBox.cs:371` — `Click`; Код библиотеки или вспомогательного проекта.
+- myButton1: `ExtLibs/Controls/FileBrowse.Designer.cs:62` — `Click`; Код библиотеки или вспомогательного проекта.
+- PictureBox: `ExtLibs/Controls/ImageLabel.Designer.cs:46` — `Click`; Код библиотеки или вспомогательного проекта.
+- comboBox1: `ExtLibs/Controls/OptionForm.Designer.cs:43` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- myButton1: `ExtLibs/Controls/OptionForm.Designer.cs:53` — `Click`; Код библиотеки или вспомогательного проекта.
+- myButton2: `ExtLibs/Controls/OptionForm.Designer.cs:64` — `Click`; Код библиотеки или вспомогательного проекта.
+- Cancel: `ExtLibs/Controls/ProgressReporterDialogue.designer.cs:69` — `Click`; Код библиотеки или вспомогательного проекта.
+- Details...: `ExtLibs/Controls/ProgressReporterDialogue.designer.cs:76` — `LinkClicked`; Код библиотеки или вспомогательного проекта.
+- Close: `ExtLibs/Controls/ProgressReporterDialogue.designer.cs:83` — `Click`; Код библиотеки или вспомогательного проекта.
+- CHK_rotate: `ExtLibs/Controls/ProgressReporterSphere.cs:57` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- chk_auto: `ExtLibs/Controls/ProgressReporterSphere.cs:79` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- numericUpDown1: `ExtLibs/Controls/RangeControl.cs:182` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- trackBar1: `ExtLibs/Controls/RangeControl.cs:183` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- comboBox1: `ExtLibs/Controls/ValuesControl.Designer.cs:47` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ExtGuided/ExtGuidedPlugin.cs:29` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_browse: `ExtLibs/ExtGuided/FilePick.Designer.cs:50` — `Click`; Код библиотеки или вспомогательного проекта.
+- button1: `ExtLibs/Flasher/FlasherForm.cs:73` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonCancel: `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcher.Designer.cs:106` — `Click`; Код библиотеки или вспомогательного проекта.
+- trackBarMaxZoom: `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcherMenu.Designer.cs:68` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- trackBarMinZoom: `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcherMenu.Designer.cs:80` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- numericUpDownMinZoom: `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcherMenu.Designer.cs:150` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- numericUpDownMaxZoom: `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcherMenu.Designer.cs:174` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- btnStart: `ExtLibs/GStreamerHud/MainForm.cs:229` — `Click`; Код библиотеки или вспомогательного проекта.
+- btnStop: `ExtLibs/GStreamerHud/MainForm.cs:249` — `Click`; Код библиотеки или вспомогательного проекта.
+- btnClose: `ExtLibs/ImageVisualizer/src/ImageVisualizer14/ImageForm.Designer.cs:51` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_Start: `ExtLibs/Installer/Installer.Designer.cs:48` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_folder: `ExtLibs/Installer/Installer.Designer.cs:74` — `Click`; Код библиотеки или вспомогательного проекта.
+- radioButton1: `ExtLibs/Installer/Installer.Designer.cs:86` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- radioButton2: `ExtLibs/Installer/Installer.Designer.cs:98` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- radioButton3: `ExtLibs/Installer/Installer.Designer.cs:110` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- ledBulb5: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:74` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb2: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:85` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb3: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:96` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb4: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:107` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb1: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:118` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb19: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:130` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb17: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:141` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb18: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:152` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb16: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:163` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb15: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:174` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb14: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:185` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb13: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:196` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb6: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:208` — `Click`; Код библиотеки или вспомогательного проекта.
+- ledBulb7: `ExtLibs/LEDBulb/Bulb/Form1.Designer.cs:221` — `Click`; Код библиотеки или вспомогательного проекта.
+- men: `ExtLibs/MissionPlanner.Stats/StatsPlugin.cs:68` — `Click`; Код библиотеки или вспомогательного проекта.
+- checkBox: `ExtLibs/OSDConfigurator/GUI/ItemControls/CommonItemControl.cs:23` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- label: `ExtLibs/OSDConfigurator/GUI/ItemControls/CommonItemControl.cs:25` — `MouseClick`; Код библиотеки или вспомогательного проекта.
+- this: `ExtLibs/OSDConfigurator/GUI/ItemControls/CommonItemControl.cs:26` — `MouseClick`; Код библиотеки или вспомогательного проекта.
+- tbValue: `ExtLibs/OSDConfigurator/GUI/OptionControls/BitwiseSettingControl.cs:26` — `KeyDown`; Код библиотеки или вспомогательного проекта.
+- checkBox: `ExtLibs/OSDConfigurator/GUI/OptionControls/BoolSettingControl.cs:23` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- comboValue: `ExtLibs/OSDConfigurator/GUI/OptionControls/DropdownSettingControl.cs:34` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- numBox: `ExtLibs/OSDConfigurator/GUI/OptionControls/IntSpinSettingControl.cs:23` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- cbType: `ExtLibs/OSDConfigurator/GUI/Osd56ItemsSetup/ItemControl.Designer.cs:58` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- cbReducedView: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:63` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- cbUseNameCaptions: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:64` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- cbHighDefView: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:65` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- btnClearAll: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:67` — `Click`; Код библиотеки или вспомогательного проекта.
+- btnCopy: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:69` — `Click`; Код библиотеки или вспомогательного проекта.
+- btnPaste: `ExtLibs/OSDConfigurator/GUI/ScreenControl.cs:71` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonMoveUp: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:51` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonMoveDown: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:62` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonShow: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:73` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonHide: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:84` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonOK: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:106` — `Click`; Код библиотеки или вспомогательного проекта.
+- buttonCancel: `ExtLibs/ObjectListView/Utilities/ColumnSelectionForm.Designer.cs:118` — `Click`; Код библиотеки или вспомогательного проекта.
+- CMB_comport: `ExtLibs/SimpleExample/simpleexample.Designer.cs:47` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_connect: `ExtLibs/SimpleExample/simpleexample.Designer.cs:73` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_armdisarm: `ExtLibs/SimpleExample/simpleexample.Designer.cs:83` — `Click`; Код библиотеки или вспомогательного проекта.
+- but_mission: `ExtLibs/SimpleExample/simpleexample.Designer.cs:93` — `Click`; Код библиотеки или вспомогательного проекта.
+- but: `ExtLibs/SimpleGrid/SimpleGridPlugin.cs:41` — `Click`; Код библиотеки или вспомогательного проекта.
+- NUM_UpDownFlySpeed: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:210` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_spacing: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:237` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_overshoot2: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:258` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_angle: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:269` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_altitude: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:295` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- Accept: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:307` — `Click`; Код библиотеки или вспомогательного проекта.
+- CMB_startfrom: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:319` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_Distance: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:346` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- NUM_overshoot: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:357` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- Internals: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:381` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- Grid: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:390` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- Markers: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:399` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- Boundary: `ExtLibs/SimpleGrid/SimpleGridUI.Designer.cs:408` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- obtainFrmMod: `ExtLibs/TrackerHome/TrackerHomeGPS.cs:36` — `Click`; Код библиотеки или вспомогательного проекта.
+- setAtLoc: `ExtLibs/TrackerHome/TrackerHomeGPS.cs:38` — `Click`; Код библиотеки или вспомогательного проекта.
+- _btnBack: `ExtLibs/Xamarin.Forms.Platform.WinForms/Controls/WFormsCarouselPage.cs:67` — `Click`; Код библиотеки или вспомогательного проекта.
+- _btnForward: `ExtLibs/Xamarin.Forms.Platform.WinForms/Controls/WFormsCarouselPage.cs:68` — `Click`; Код библиотеки или вспомогательного проекта.
+- _btnSearch: `ExtLibs/Xamarin.Forms.Platform.WinForms/Controls/WFormsSearchBar.cs:88` — `Click`; Код библиотеки или вспомогательного проекта.
+- _textbox: `ExtLibs/Xamarin.Forms.Platform.WinForms/Controls/WFormsSearchBar.cs:93` — `KeyDown`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/ButtonRenderer.cs:40` — `Click`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/DatePickerRenderer.cs:40` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/ImageButtonRenderer.cs:50` — `Click`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/ImageButtonRenderer.cs:55` — `KeyDown`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/ImageButtonRenderer.cs:56` — `KeyUp`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/PickerRenderer.cs:48` — `SelectedIndexChanged`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/SliderRenderer.cs:44` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/StepperRenderer.cs:37` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- e.NewControl: `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/SwitchRenderer.cs:37` — `CheckedChanged`; Код библиотеки или вспомогательного проекта.
+- tracklog: `ExtLibs/Xamarin/Xamarin/GCSViews/FlightData.xaml.cs:1588` — `ValueChanged`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:126` — `Click`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:133` — `Click`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:154` — `Click`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:184` — `Click`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:194` — `Click`; Код библиотеки или вспомогательного проекта.
+- item: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:204` — `Click`; Код библиотеки или вспомогательного проекта.
+- this: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.Designer.cs:64` — `KeyUp`; Код библиотеки или вспомогательного проекта.
+- this: `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.Designer.cs:65` — `KeyDown`; Код библиотеки или вспомогательного проекта.
+
+## Дополнительные инструменты: 136
+
+- but_graphit: `Controls/DroneCANInspector.cs:249` — `Click`; Инспектор или диагностика.
+- but_subscribe: `Controls/DroneCANInspector.cs:259` — `Click`; Инспектор или диагностика.
+- cmb_msg: `Controls/DroneCANSubscriber.cs:45` — `SelectedIndexChanged`; Инспектор или диагностика.
+- but_graphit: `Controls/MAVLinkInspector.cs:245` — `Click`; Инспектор или диагностика.
+- chk_gcstraffic: `Controls/MAVLinkInspector.cs:256` — `CheckedChanged`; Инспектор или диагностика.
+- but_arm: `Swarm/FollowLeader/Control.Designer.cs:58` — `Click`; Многоаппаратная работа; требует разбора.
+- but_takeoff: `Swarm/FollowLeader/Control.Designer.cs:68` — `Click`; Многоаппаратная работа; требует разбора.
+- but_auto: `Swarm/FollowLeader/Control.Designer.cs:78` — `Click`; Многоаппаратная работа; требует разбора.
+- but_master: `Swarm/FollowLeader/Control.Designer.cs:88` — `Click`; Многоаппаратная работа; требует разбора.
+- numericUpDown1: `Swarm/FollowLeader/Control.Designer.cs:102` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- numericUpDown2: `Swarm/FollowLeader/Control.Designer.cs:139` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- but_start: `Swarm/FollowLeader/Control.Designer.cs:149` — `Click`; Многоаппаратная работа; требует разбора.
+- but_guided: `Swarm/FollowLeader/Control.Designer.cs:159` — `Click`; Многоаппаратная работа; требует разбора.
+- numericUpDown3: `Swarm/FollowLeader/Control.Designer.cs:182` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- but_navguided: `Swarm/FollowLeader/Control.Designer.cs:192` — `Click`; Многоаппаратная работа; требует разбора.
+- but_airmaster: `Swarm/FollowLeader/Control.Designer.cs:202` — `Click`; Многоаппаратная работа; требует разбора.
+- CMB_mavs: `Swarm/FollowPathControl.Designer.cs:52` — `SelectedIndexChanged`; Многоаппаратная работа; требует разбора.
+- BUT_connect: `Swarm/FollowPathControl.Designer.cs:66` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Start: `Swarm/FollowPathControl.Designer.cs:81` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_leader: `Swarm/FollowPathControl.Designer.cs:95` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Disarm: `Swarm/FollowPathControl.Designer.cs:109` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Arm: `Swarm/FollowPathControl.Designer.cs:123` — `Click`; Многоаппаратная работа; требует разбора.
+- CMB_mavs: `Swarm/FormationControl.Designer.cs:61` — `SelectedIndexChanged`; Многоаппаратная работа; требует разбора.
+- BUT_Start: `Swarm/FormationControl.Designer.cs:82` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_leader: `Swarm/FormationControl.Designer.cs:92` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Land: `Swarm/FormationControl.Designer.cs:102` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Takeoff: `Swarm/FormationControl.Designer.cs:112` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Disarm: `Swarm/FormationControl.Designer.cs:122` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Arm: `Swarm/FormationControl.Designer.cs:132` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_Updatepos: `Swarm/FormationControl.Designer.cs:166` — `Click`; Многоаппаратная работа; требует разбора.
+- but_guided: `Swarm/FormationControl.Designer.cs:192` — `Click`; Многоаппаратная работа; требует разбора.
+- but_auto: `Swarm/FormationControl.Designer.cs:202` — `Click`; Многоаппаратная работа; требует разбора.
+- changeAltToolStripMenuItem: `Swarm/Grid.Designer.cs:50` — `Click`; Многоаппаратная работа; требует разбора.
+- CHK_vertical: `Swarm/Grid.Designer.cs:62` — `CheckedChanged`; Многоаппаратная работа; требует разбора.
+- but_start: `Swarm/SRB/Control.Designer.cs:63` — `Click`; Многоаппаратная работа; требует разбора.
+- but_z: `Swarm/SRB/Control.Designer.cs:73` — `Click`; Многоаппаратная работа; требует разбора.
+- but_land: `Swarm/SRB/Control.Designer.cs:83` — `Click`; Многоаппаратная работа; требует разбора.
+- but_stop: `Swarm/SRB/Control.Designer.cs:93` — `Click`; Многоаппаратная работа; требует разбора.
+- num_TakeOffAlt: `Swarm/SRB/Control.Designer.cs:106` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- num_minoffset: `Swarm/SRB/Control.Designer.cs:137` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- num_maxoffset: `Swarm/SRB/Control.Designer.cs:159` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- num_zspeed: `Swarm/SRB/Control.Designer.cs:223` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- comboBox1: `Swarm/Sequence/LayoutEditor.cs:99` — `SelectedIndexChanged`; Многоаппаратная работа; требует разбора.
+- BUT_new: `Swarm/Sequence/LayoutEditor.cs:119` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_load: `Swarm/Sequence/LayoutEditor.cs:129` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_save: `Swarm/Sequence/LayoutEditor.cs:140` — `Click`; Многоаппаратная работа; требует разбора.
+- listBox1: `Swarm/Sequence/LayoutEditor.cs:153` — `SelectedIndexChanged`; Многоаппаратная работа; требует разбора.
+- listBox1: `Swarm/Sequence/LayoutEditor.cs:156` — `KeyUp`; Многоаппаратная работа; требует разбора.
+- BUT_addstep: `Swarm/Sequence/LayoutEditor.cs:173` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_runstep: `Swarm/Sequence/LayoutEditor.cs:183` — `Click`; Многоаппаратная работа; требует разбора.
+- BUT_resetstep: `Swarm/Sequence/LayoutEditor.cs:202` — `Click`; Многоаппаратная работа; требует разбора.
+- num_drones: `Swarm/Sequence/LayoutEditor.cs:225` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- but_takeoff: `Swarm/Sequence/LayoutEditor.cs:235` — `Click`; Многоаппаратная работа; требует разбора.
+- but_setimage: `Swarm/Sequence/LayoutEditor.cs:245` — `Click`; Многоаппаратная работа; требует разбора.
+- but: `Swarm/Sequence/LayoutEditor.cs:678` — `Click`; Многоаппаратная работа; требует разбора.
+- numericUpDown1: `Swarm/WaypointLeader/WPControl.Designer.cs:77` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- numericUpDown2: `Swarm/WaypointLeader/WPControl.Designer.cs:115` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- num_useroffline: `Swarm/WaypointLeader/WPControl.Designer.cs:169` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- num_rtl_alt: `Swarm/WaypointLeader/WPControl.Designer.cs:200` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- but_rth: `Swarm/WaypointLeader/WPControl.Designer.cs:211` — `Click`; Многоаппаратная работа; требует разбора.
+- but_resetmode: `Swarm/WaypointLeader/WPControl.Designer.cs:222` — `Click`; Многоаппаратная работа; требует разбора.
+- but_airmaster: `Swarm/WaypointLeader/WPControl.Designer.cs:233` — `Click`; Многоаппаратная работа; требует разбора.
+- but_start: `Swarm/WaypointLeader/WPControl.Designer.cs:244` — `Click`; Многоаппаратная работа; требует разбора.
+- but_master: `Swarm/WaypointLeader/WPControl.Designer.cs:255` — `Click`; Многоаппаратная работа; требует разбора.
+- but_setmoderltland: `Swarm/WaypointLeader/WPControl.Designer.cs:266` — `Click`; Многоаппаратная работа; требует разбора.
+- num_wpnav_accel: `Swarm/WaypointLeader/WPControl.Designer.cs:287` — `ValueChanged`; Многоаппаратная работа; требует разбора.
+- chk_V: `Swarm/WaypointLeader/WPControl.Designer.cs:298` — `CheckedChanged`; Многоаппаратная работа; требует разбора.
+- chk_alt_interleave: `Swarm/WaypointLeader/WPControl.Designer.cs:335` — `CheckedChanged`; Многоаппаратная работа; требует разбора.
+- Force Accel Cal: `temp.Designer.cs:291` — `Click`; Окно Ctrl+F.
+- Force Compass Cal: `temp.Designer.cs:299` — `Click`; Окно Ctrl+F.
+- APJ Tool: `temp.Designer.cs:307` — `Click`; Окно Ctrl+F.
+- CoT: `temp.Designer.cs:315` — `Click`; Окно Ctrl+F.
+- Proximity: `temp.Designer.cs:323` — `Click`; Окно Ctrl+F.
+- Follow Swarm: `temp.Designer.cs:331` — `Click`; Окно Ctrl+F.
+- Lockup MAV: `temp.Designer.cs:344` — `Click`; Окно Ctrl+F.
+- grab threads.txt: `temp.Designer.cs:352` — `Click`; Окно Ctrl+F.
+- extract gps_inject: `temp.Designer.cs:360` — `Click`; Окно Ctrl+F.
+- DEM: `temp.Designer.cs:368` — `Click`; Окно Ctrl+F.
+- mag calb log: `temp.Designer.cs:376` — `Click`; Окно Ctrl+F.
+- Custom GDAL: `temp.Designer.cs:384` — `Click`; Окно Ctrl+F.
+- ReSort All logs: `temp.Designer.cs:392` — `Click`; Окно Ctrl+F.
+- opticalflow calib: `temp.Designer.cs:400` — `Click`; Окно Ctrl+F.
+- logdownload scp: `temp.Designer.cs:408` — `Click`; Окно Ctrl+F.
+- signing: `temp.Designer.cs:416` — `Click`; Окно Ctrl+F.
+- adjust aircraft baro height: `temp.Designer.cs:424` — `Click`; Окно Ctrl+F.
+- Split DFLog: `temp.Designer.cs:432` — `Click`; Окно Ctrl+F.
+- driver clean: `temp.Designer.cs:440` — `Click`; Окно Ctrl+F.
+- Age Map Data: `temp.Designer.cs:448` — `Click`; Окно Ctrl+F.
+- parse packet bytes: `temp.Designer.cs:456` — `Click`; Окно Ctrl+F.
+- vlc: `temp.Designer.cs:464` — `Click`; Окно Ctrl+F.
+- Sequence Swarm: `temp.Designer.cs:477` — `Click`; Окно Ctrl+F.
+- decode HWIDs: `temp.Designer.cs:485` — `Click`; Окно Ctrl+F.
+- QNH: `temp.Designer.cs:493` — `Click`; Окно Ctrl+F.
+- reboot pixhawk: `temp.Designer.cs:501` — `Click`; Окно Ctrl+F.
+- 3D Map: `temp.Designer.cs:509` — `Click`; Окно Ctrl+F.
+- Message Interval: `temp.Designer.cs:517` — `Click`; Окно Ctrl+F.
+- Bootloader Upgrade: `temp.Designer.cs:525` — `Click`; Окно Ctrl+F.
+- FFT: `temp.Designer.cs:533` — `Click`; Окно Ctrl+F.
+- Toggle Safety Switch: `temp.Designer.cs:541` — `Click`; Окно Ctrl+F.
+- Param Restore: `temp.Designer.cs:549` — `Click`; Окно Ctrl+F.
+- MAVLink Inspector: `temp.Designer.cs:557` — `Click`; Окно Ctrl+F.
+- sitl streamcombiner: `temp.Designer.cs:565` — `Click`; Окно Ctrl+F.
+- Anon Log: `temp.Designer.cs:573` — `Click`; Окно Ctrl+F.
+- DashWare: `temp.Designer.cs:581` — `Click`; Окно Ctrl+F.
+- logindex: `temp.Designer.cs:629` — `Click`; Окно Ctrl+F.
+- arm and takeoff: `temp.Designer.cs:636` — `Click`; Окно Ctrl+F.
+- map logs: `temp.Designer.cs:644` — `Click`; Окно Ctrl+F.
+- gimbal test: `temp.Designer.cs:657` — `Click`; Окно Ctrl+F.
+- structtest: `temp.Designer.cs:665` — `Click`; Окно Ctrl+F.
+- Clear Custom Maps: `temp.Designer.cs:703` — `Click`; Окно Ctrl+F.
+- rip all fw: `temp.Designer.cs:711` — `Click`; Окно Ctrl+F.
+- Inject GE: `temp.Designer.cs:719` — `Click`; Окно Ctrl+F.
+- Sort TLogs: `temp.Designer.cs:737` — `Click`; Окно Ctrl+F.
+- Mavlink: `temp.Designer.cs:770` — `Click`; Окно Ctrl+F.
+- MicroDrone: `temp.Designer.cs:778` — `Click`; Окно Ctrl+F.
+- NMEA: `temp.Designer.cs:786` — `Click`; Окно Ctrl+F.
+- Geo ref images: `temp.Designer.cs:793` — `Click`; Окно Ctrl+F.
+- Warning Manager: `temp.Designer.cs:801` — `Click`; Окно Ctrl+F.
+- Lang Edit: `temp.Designer.cs:809` — `Click`; Окно Ctrl+F.
+- Follow Me: `temp.Designer.cs:817` — `Click`; Окно Ctrl+F.
+- Param gen: `temp.Designer.cs:825` — `Click`; Окно Ctrl+F.
+- OSDVideo: `temp.Designer.cs:833` — `Click`; Окно Ctrl+F.
+- Moving Base: `temp.Designer.cs:841` — `Click`; Окно Ctrl+F.
+- Shp to Poly: `temp.Designer.cs:849` — `Click`; Окно Ctrl+F.
+- Swarm: `temp.Designer.cs:857` — `Click`; Окно Ctrl+F.
+- Follow the leader: `temp.Designer.cs:865` — `Click`; Окно Ctrl+F.
+- MAVSerial pass: `temp.Designer.cs:878` — `Click`; Окно Ctrl+F.
+- hex Mavlink decode: `temp.Designer.cs:886` — `Click`; Окно Ctrl+F.
+- Start Remote df logger: `temp.Designer.cs:1034` — `Click`; Окно Ctrl+F.
+- Manage Command List: `temp.Designer.cs:1047` — `Click`; Окно Ctrl+F.
+- DFU Mode: `temp.Designer.cs:1060` — `Click`; Окно Ctrl+F.
+- lbl: `temp.cs:910` — `Click`; Окно Ctrl+F.
+- butt: `temp.cs:920` — `Click`; Окно Ctrl+F.
+- but: `temp.cs:1040` — `Click`; Окно Ctrl+F.
+- but2: `temp.cs:1063` — `Click`; Окно Ctrl+F.
+- mavlinkNumericUpDown: `temp.cs:1182` — `ValueChanged`; Окно Ctrl+F.
+
+## Дополнительные средства: разобрать: 25
+
+- linklbl: `Common.cs:367` — `LinkClicked`; Требуется ручная классификация.
+- Показать консоль(рестарт): `GCSViews/Help.Designer.cs:51` — `CheckedChanged`; Требуется ручная классификация.
+- Проверить обновления: `GCSViews/Help.Designer.cs:58` — `Click`; Требуется ручная классификация.
+- Change Log: `GCSViews/Help.Designer.cs:65` — `LinkClicked`; Требуется ручная классификация.
+- Check for BETA Updates: `GCSViews/Help.Designer.cs:72` — `Click`; Требуется ручная классификация.
+- Save: `ResEdit.Designer.cs:89` — `Click`; Требуется ручная классификация.
+- comboBox1: `ResEdit.Designer.cs:96` — `SelectedIndexChanged`; Требуется ручная классификация.
+- Load trans: `ResEdit.Designer.cs:108` — `Click`; Требуется ручная классификация.
+- Copy Clipboard: `ResEdit.Designer.cs:115` — `Click`; Требуется ручная классификация.
+- but_verify: `Utilities/AirMarket.cs:133` — `Click`; Требуется ручная классификация.
+- chk_enable: `Utilities/AirMarket.cs:144` — `CheckedChanged`; Требуется ручная классификация.
+- TXT_terminal: `Utilities/SSHTerminal.cs:69` — `KeyDown`; Требуется ручная классификация.
+- CMB_Source: `Warnings/WarningControl.cs:105` — `SelectedIndexChanged`; Требуется ручная классификация.
+- CMB_condition: `Warnings/WarningControl.cs:115` — `SelectedIndexChanged`; Требуется ручная классификация.
+- NUM_warning: `Warnings/WarningControl.cs:134` — `ValueChanged`; Требуется ручная классификация.
+- NUM_repeattime: `Warnings/WarningControl.cs:147` — `ValueChanged`; Требуется ручная классификация.
+- but_addchild: `Warnings/WarningControl.cs:166` — `Click`; Требуется ручная классификация.
+- but_remove: `Warnings/WarningControl.cs:176` — `Click`; Требуется ручная классификация.
+- CB_type: `Warnings/WarningControl.cs:187` — `CheckedChanged`; Требуется ручная классификация.
+- CMB_color: `Warnings/WarningControl.cs:197` — `SelectedIndexChanged`; Требуется ручная классификация.
+- BUT_Add: `Warnings/WarningsManager.Designer.cs:84` — `Click`; Требуется ручная классификация.
+- BUT_save: `Warnings/WarningsManager.Designer.cs:94` — `Click`; Требуется ручная классификация.
+- button1: `resedit/Form1.Designer.cs:101` — `Click`; Требуется ручная классификация.
+- button2: `resedit/Form1.Designer.cs:112` — `Click`; Требуется ручная классификация.
+- button3: `resedit/Form1.Designer.cs:140` — `Click`; Требуется ручная классификация.
+
+## Журналы: 81
+
+- Лог > KML: `GCSViews/FlightData.Designer.cs:2351` — `Click`; FlightData: журнал или экспорт.
+- Старт/Стоп: `GCSViews/FlightData.Designer.cs:2362` — `Click`; FlightData: журнал или экспорт.
+- Download DataFlash Log Via Mavlink: `GCSViews/FlightData.Designer.cs:2400` — `Click`; FlightData: журнал или экспорт.
+- Geo Reference Images: `GCSViews/FlightData.Designer.cs:2407` — `Click`; FlightData: журнал или экспорт.
+- Review a Log: `GCSViews/FlightData.Designer.cs:2418` — `Click`; FlightData: журнал или экспорт.
+- Create Matlab File: `GCSViews/FlightData.Designer.cs:2429` — `Click`; FlightData: журнал или экспорт.
+- Convert .Bin to .Log: `GCSViews/FlightData.Designer.cs:2440` — `Click`; FlightData: журнал или экспорт.
+- Create KML + gpx: `GCSViews/FlightData.Designer.cs:2451` — `Click`; FlightData: журнал или экспорт.
+- Auto Analysis: `GCSViews/FlightData.Designer.cs:2462` — `Click`; FlightData: журнал или экспорт.
+- tracklog: `GCSViews/FlightData.cs:5736` — `ValueChanged`; FlightData: журнал или экспорт.
+- BUT_Geotagimages: `GeoRef/Georefimage.Designer.cs:114` — `Click`; Журналы или геопривязка.
+- BUT_estoffset: `GeoRef/Georefimage.Designer.cs:122` — `Click`; Журналы или геопривязка.
+- BUT_doit: `GeoRef/Georefimage.Designer.cs:130` — `Click`; Журналы или геопривязка.
+- BUT_browsedir: `GeoRef/Georefimage.Designer.cs:138` — `Click`; Журналы или геопривязка.
+- BUT_browselog: `GeoRef/Georefimage.Designer.cs:146` — `Click`; Журналы или геопривязка.
+- BUT_networklinkgeoref: `GeoRef/Georefimage.Designer.cs:154` — `Click`; Журналы или геопривязка.
+- RDIO_TimeOffset: `GeoRef/Georefimage.Designer.cs:171` — `CheckedChanged`; Журналы или геопривязка.
+- RDIO_CAMMsgSynchro: `GeoRef/Georefimage.Designer.cs:180` — `CheckedChanged`; Журналы или геопривязка.
+- num_minshutter: `GeoRef/Georefimage.Designer.cs:303` — `ValueChanged`; Журналы или геопривязка.
+- chk_usegps2: `GeoRef/Georefimage.Designer.cs:340` — `CheckedChanged`; Журналы или геопривязка.
+- CHECK_AMSLAlt_Use: `GeoRef/Georefimage.Designer.cs:359` — `CheckedChanged`; Журналы или геопривязка.
+- chk_cammsg: `GeoRef/Georefimage.Designer.cs:385` — `CheckedChanged`; Журналы или геопривязка.
+- RDIO_trigmsg: `GeoRef/Georefimage.Designer.cs:392` — `CheckedChanged`; Журналы или геопривязка.
+- chk_datagrid: `Log/LogBrowse.cs:451` — `CheckedChanged`; Журналы или геопривязка.
+- chk_time: `Log/LogBrowse.cs:455` — `CheckedChanged`; Журналы или геопривязка.
+- CHK_map: `Log/LogBrowse.cs:456` — `CheckedChanged`; Журналы или геопривязка.
+- chk_errors: `Log/LogBrowse.cs:457` — `CheckedChanged`; Журналы или геопривязка.
+- chk_mode: `Log/LogBrowse.cs:458` — `CheckedChanged`; Журналы или геопривязка.
+- chk_msg: `Log/LogBrowse.cs:459` — `CheckedChanged`; Журналы или геопривязка.
+- VBar: `Log/LogBrowse.cs:3685` — `ValueChanged`; Журналы или геопривязка.
+- Export Visible: `Log/LogBrowse.designer.cs:99` — `Click`; Журналы или геопривязка.
+- Export Files: `Log/LogBrowse.designer.cs:105` — `Click`; Журналы или геопривязка.
+- Graph Left: `Log/LogBrowse.designer.cs:112` — `Click`; Журналы или геопривязка.
+- Clear Graph: `Log/LogBrowse.designer.cs:119` — `Click`; Журналы или геопривязка.
+- Load A Log: `Log/LogBrowse.designer.cs:126` — `Click`; Журналы или геопривязка.
+- zg1: `Log/LogBrowse.designer.cs:176` — `MouseDoubleClick`; Журналы или геопривязка.
+- Show Params: `Log/LogBrowse.designer.cs:266` — `CheckedChanged`; Журналы или геопривязка.
+- Events: `Log/LogBrowse.designer.cs:275` — `CheckedChanged`; Журналы или геопривязка.
+- Data Table: `Log/LogBrowse.designer.cs:282` — `CheckedChanged`; Журналы или геопривязка.
+- MSG: `Log/LogBrowse.designer.cs:291` — `CheckedChanged`; Журналы или геопривязка.
+- Errors: `Log/LogBrowse.designer.cs:300` — `CheckedChanged`; Журналы или геопривязка.
+- Mode: `Log/LogBrowse.designer.cs:309` — `CheckedChanged`; Журналы или геопривязка.
+- Graph Right: `Log/LogBrowse.designer.cs:316` — `Click`; Журналы или геопривязка.
+- Time: `Log/LogBrowse.designer.cs:325` — `CheckedChanged`; Журналы или геопривязка.
+- Map: `Log/LogBrowse.designer.cs:332` — `CheckedChanged`; Журналы или геопривязка.
+- CMB_preselect: `Log/LogBrowse.designer.cs:340` — `SelectedIndexChanged`; Журналы или геопривязка.
+- Remove Item: `Log/LogBrowse.designer.cs:347` — `Click`; Журналы или геопривязка.
+- dataGridView1: `Log/LogBrowse.designer.cs:359` — `CellDoubleClick`; Журналы или геопривязка.
+- treeView1: `Log/LogBrowse.designer.cs:376` — `DoubleClick`; Журналы или геопривязка.
+- Download All Logs: `Log/LogDownload.Designer.cs:54` — `Click`; Журналы или геопривязка.
+- Download These Log: `Log/LogDownload.Designer.cs:61` — `Click`; Журналы или геопривязка.
+- Clear Logs: `Log/LogDownload.Designer.cs:68` — `Click`; Журналы или геопривязка.
+- CHK_logs: `Log/LogDownload.Designer.cs:76` — `Click`; Журналы или геопривязка.
+- Recreate KML: `Log/LogDownload.Designer.cs:89` — `Click`; Журналы или геопривязка.
+- First Person KML: `Log/LogDownload.Designer.cs:96` — `Click`; Журналы или геопривязка.
+- (adv) Dump All DF: `Log/LogDownload.Designer.cs:103` — `Click`; Журналы или геопривязка.
+- .bin to .log: `Log/LogDownload.Designer.cs:110` — `Click`; Журналы или геопривязка.
+- Download All Logs: `Log/LogDownloadMavLink.Designer.cs:66` — `Click`; Журналы или геопривязка.
+- Download Selected Logs: `Log/LogDownloadMavLink.Designer.cs:74` — `Click`; Журналы или геопривязка.
+- Clear Logs: `Log/LogDownloadMavLink.Designer.cs:82` — `Click`; Журналы или геопривязка.
+- Create KML: `Log/LogDownloadMavLink.Designer.cs:97` — `Click`; Журналы или геопривязка.
+- First Person KML: `Log/LogDownloadMavLink.Designer.cs:105` — `Click`; Журналы или геопривязка.
+- .bin to .log: `Log/LogDownloadMavLink.Designer.cs:113` — `Click`; Журналы или геопривязка.
+- Download All Logs: `Log/LogDownloadscp.Designer.cs:66` — `Click`; Журналы или геопривязка.
+- Download Selected Logs: `Log/LogDownloadscp.Designer.cs:74` — `Click`; Журналы или геопривязка.
+- Clear Logs: `Log/LogDownloadscp.Designer.cs:82` — `Click`; Журналы или геопривязка.
+- Recreate KML: `Log/LogDownloadscp.Designer.cs:97` — `Click`; Журналы или геопривязка.
+- First Person KML: `Log/LogDownloadscp.Designer.cs:105` — `Click`; Журналы или геопривязка.
+- .bin to .log: `Log/LogDownloadscp.Designer.cs:113` — `Click`; Журналы или геопривязка.
+- objectListView1: `Log/LogIndex.Designer.cs:94` — `SelectedIndexChanged`; Журналы или геопривязка.
+- BUT_changedir: `Log/LogIndex.Designer.cs:185` — `Click`; Журналы или геопривязка.
+- btnDeleteLog: `Log/LogIndex.Designer.cs:197` — `Click`; Журналы или геопривязка.
+- but_defaultlogdir: `Log/LogIndex.Designer.cs:218` — `Click`; Журналы или геопривязка.
+- Create KML + GPX: `Log/MavlinkLog.Designer.cs:56` — `Click`; Журналы или геопривязка.
+- Convert to Text: `Log/MavlinkLog.Designer.cs:68` — `Click`; Журналы или геопривязка.
+- Graph Log: `Log/MavlinkLog.Designer.cs:75` — `Click`; Журналы или геопривязка.
+- Convert to CSV: `Log/MavlinkLog.Designer.cs:94` — `Click`; Журналы или геопривязка.
+- Extract Params: `Log/MavlinkLog.Designer.cs:101` — `Click`; Журналы или геопривязка.
+- Extract WPs: `Log/MavlinkLog.Designer.cs:108` — `Click`; Журналы или геопривязка.
+- Create Matlab file: `Log/MavlinkLog.Designer.cs:115` — `Click`; Журналы или геопривязка.
+- Extract CS: `Log/MavlinkLog.Designer.cs:142` — `Click`; Журналы или геопривязка.
+
+## Карта и миссии: 157
+
+- but: `ExtLibs/MissionPlanner.Gridv2/GridPluginv2.cs:45` — `Click`; Планировщик или генератор маршрута.
+- Accept: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:113` — `Click`; Планировщик или генератор маршрута.
+- NUM_angle: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:129` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_altitude: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:160` — `ValueChanged`; Планировщик или генератор маршрута.
+- numericUpDownFlySpeed: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:227` — `ValueChanged`; Планировщик или генератор маршрута.
+- CMB_camera: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:242` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- Footprints: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:260` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Internals: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:267` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Grid: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:276` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Markers: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:285` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Boundary: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:294` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Portrait: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:476` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Landscape: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:483` — `CheckedChanged`; Планировщик или генератор маршрута.
+- NUM_maxflttime: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:526` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_maxspd: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:557` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_minspd: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:583` — `ValueChanged`; Планировщик или генератор маршрута.
+- CMB_aircraft: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:595` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- Pan: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:616` — `Click`; Планировщик или генератор маршрута.
+- Box: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:622` — `Click`; Планировщик или генератор маршрута.
+- Move Box: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:628` — `Click`; Планировщик или генератор маршрута.
+- Edit Box: `ExtLibs/MissionPlanner.Gridv2/GridUIv2.Designer.cs:634` — `Click`; Планировщик или генератор маршрута.
+- Write Fast: `GCSViews/FlightPlanner.Designer.cs:306` — `Click`; Планировщик или генератор маршрута.
+- Записать WP: `GCSViews/FlightPlanner.Designer.cs:314` — `Click`; Планировщик или генератор маршрута.
+- Считать WP: `GCSViews/FlightPlanner.Designer.cs:322` — `Click`; Планировщик или генератор маршрута.
+- Коорд. Базы: `GCSViews/FlightPlanner.Designer.cs:341` — `LinkClicked`; Планировщик или генератор маршрута.
+- MAVFTP: `GCSViews/FlightPlanner.Designer.cs:444` — `CheckedChanged`; Планировщик или генератор маршрута.
+- ˅: `GCSViews/FlightPlanner.Designer.cs:452` — `Click`; Планировщик или генератор маршрута.
+- Relative: `GCSViews/FlightPlanner.Designer.cs:459` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- Spline: `GCSViews/FlightPlanner.Designer.cs:466` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Commands: `GCSViews/FlightPlanner.Designer.cs:524` — `CellContentClick`; Планировщик или генератор маршрута.
+- Добавить WP: `GCSViews/FlightPlanner.Designer.cs:680` — `Click`; Планировщик или генератор маршрута.
+- Verify WP Height: `GCSViews/FlightPlanner.Designer.cs:689` — `Click`; Планировщик или генератор маршрута.
+- Inject Custom Map: `GCSViews/FlightPlanner.Designer.cs:743` — `Click`; Планировщик или генератор маршрута.
+- Grid: `GCSViews/FlightPlanner.Designer.cs:750` — `CheckedChanged`; Планировщик или генератор маршрута.
+- View KML: `GCSViews/FlightPlanner.Designer.cs:765` — `LinkClicked`; Планировщик или генератор маршрута.
+- Загрузить WP-файл: `GCSViews/FlightPlanner.Designer.cs:787` — `Click`; Планировщик или генератор маршрута.
+- Save File: `GCSViews/FlightPlanner.Designer.cs:795` — `Click`; Планировщик или генератор маршрута.
+- Zoomlevel: `GCSViews/FlightPlanner.Designer.cs:854` — `ValueChanged`; Планировщик или генератор маршрута.
+- cmb_missiontype: `GCSViews/FlightPlanner.Designer.cs:888` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- Удалить WP: `GCSViews/FlightPlanner.Designer.cs:955` — `Click`; Планировщик или генератор маршрута.
+- Insert Wp: `GCSViews/FlightPlanner.Designer.cs:963` — `Click`; Планировщик или генератор маршрута.
+- At Current Position: `GCSViews/FlightPlanner.Designer.cs:969` — `Click`; Планировщик или генератор маршрута.
+- Insert Spline WP: `GCSViews/FlightPlanner.Designer.cs:975` — `Click`; Планировщик или генератор маршрута.
+- Всегда: `GCSViews/FlightPlanner.Designer.cs:990` — `Click`; Планировщик или генератор маршрута.
+- Время: `GCSViews/FlightPlanner.Designer.cs:996` — `Click`; Планировщик или генератор маршрута.
+- Круги: `GCSViews/FlightPlanner.Designer.cs:1002` — `Click`; Планировщик или генератор маршрута.
+- Начало: `GCSViews/FlightPlanner.Designer.cs:1016` — `Click`; Планировщик или генератор маршрута.
+- WP #: `GCSViews/FlightPlanner.Designer.cs:1022` — `Click`; Планировщик или генератор маршрута.
+- RTL: `GCSViews/FlightPlanner.Designer.cs:1028` — `Click`; Планировщик или генератор маршрута.
+- Land: `GCSViews/FlightPlanner.Designer.cs:1034` — `Click`; Планировщик или генератор маршрута.
+- Takeoff: `GCSViews/FlightPlanner.Designer.cs:1040` — `Click`; Планировщик или генератор маршрута.
+- DO_SET_ROI: `GCSViews/FlightPlanner.Designer.cs:1046` — `Click`; Планировщик или генератор маршрута.
+- Fence Circle Around Home: `GCSViews/FlightPlanner.Designer.cs:1052` — `Click`; Планировщик или генератор маршрута.
+- Очистить миссию: `GCSViews/FlightPlanner.Designer.cs:1058` — `Click`; Планировщик или генератор маршрута.
+- Draw a Polygon: `GCSViews/FlightPlanner.Designer.cs:1083` — `Click`; Планировщик или генератор маршрута.
+- Clear Polygon: `GCSViews/FlightPlanner.Designer.cs:1089` — `Click`; Планировщик или генератор маршрута.
+- Save Polygon: `GCSViews/FlightPlanner.Designer.cs:1095` — `Click`; Планировщик или генератор маршрута.
+- Load Polygon: `GCSViews/FlightPlanner.Designer.cs:1101` — `Click`; Планировщик или генератор маршрута.
+- From SHP: `GCSViews/FlightPlanner.Designer.cs:1107` — `Click`; Планировщик или генератор маршрута.
+- From Current Waypoints: `GCSViews/FlightPlanner.Designer.cs:1113` — `Click`; Планировщик или генератор маршрута.
+- Offset Polygon: `GCSViews/FlightPlanner.Designer.cs:1119` — `Click`; Планировщик или генератор маршрута.
+- Area: `GCSViews/FlightPlanner.Designer.cs:1125` — `Click`; Планировщик или генератор маршрута.
+- Upload: `GCSViews/FlightPlanner.Designer.cs:1143` — `Click`; Планировщик или генератор маршрута.
+- Download: `GCSViews/FlightPlanner.Designer.cs:1149` — `Click`; Планировщик или генератор маршрута.
+- Set Return Location: `GCSViews/FlightPlanner.Designer.cs:1155` — `Click`; Планировщик или генератор маршрута.
+- Load from File: `GCSViews/FlightPlanner.Designer.cs:1161` — `Click`; Планировщик или генератор маршрута.
+- Save to File: `GCSViews/FlightPlanner.Designer.cs:1167` — `Click`; Планировщик или генератор маршрута.
+- Clear: `GCSViews/FlightPlanner.Designer.cs:1173` — `Click`; Планировщик или генератор маршрута.
+- Set Rally Point: `GCSViews/FlightPlanner.Designer.cs:1191` — `Click`; Планировщик или генератор маршрута.
+- Download: `GCSViews/FlightPlanner.Designer.cs:1197` — `Click`; Планировщик или генератор маршрута.
+- Upload: `GCSViews/FlightPlanner.Designer.cs:1203` — `Click`; Планировщик или генератор маршрута.
+- Clear Rally Points: `GCSViews/FlightPlanner.Designer.cs:1209` — `Click`; Планировщик или генератор маршрута.
+- Save Rally to File: `GCSViews/FlightPlanner.Designer.cs:1215` — `Click`; Планировщик или генератор маршрута.
+- Load Rally from File: `GCSViews/FlightPlanner.Designer.cs:1221` — `Click`; Планировщик или генератор маршрута.
+- Create Wp Circle: `GCSViews/FlightPlanner.Designer.cs:1239` — `Click`; Планировщик или генератор маршрута.
+- Create Spline Circle: `GCSViews/FlightPlanner.Designer.cs:1245` — `Click`; Планировщик или генератор маршрута.
+- Area: `GCSViews/FlightPlanner.Designer.cs:1251` — `Click`; Планировщик или генератор маршрута.
+- Text: `GCSViews/FlightPlanner.Designer.cs:1257` — `Click`; Планировщик или генератор маршрута.
+- Create Circle Survey: `GCSViews/FlightPlanner.Designer.cs:1263` — `Click`; Планировщик или генератор маршрута.
+- Survey (Grid): `GCSViews/FlightPlanner.Designer.cs:1269` — `Click`; Планировщик или генератор маршрута.
+- Измерить расстояние: `GCSViews/FlightPlanner.Designer.cs:1290` — `Click`; Планировщик или генератор маршрута.
+- Повернуть карту: `GCSViews/FlightPlanner.Designer.cs:1296` — `Click`; Планировщик или генератор маршрута.
+- Zoom To: `GCSViews/FlightPlanner.Designer.cs:1302` — `Click`; Планировщик или генератор маршрута.
+- Prefetch: `GCSViews/FlightPlanner.Designer.cs:1308` — `Click`; Планировщик или генератор маршрута.
+- Prefetch WP Path: `GCSViews/FlightPlanner.Designer.cs:1314` — `Click`; Планировщик или генератор маршрута.
+- KML Overlay: `GCSViews/FlightPlanner.Designer.cs:1320` — `Click`; Планировщик или генератор маршрута.
+- Elevation Graph: `GCSViews/FlightPlanner.Designer.cs:1326` — `Click`; Планировщик или генератор маршрута.
+- Reverse WPs: `GCSViews/FlightPlanner.Designer.cs:1332` — `Click`; Планировщик или генератор маршрута.
+- Load WP File: `GCSViews/FlightPlanner.Designer.cs:1349` — `Click`; Планировщик или генератор маршрута.
+- Load and Append: `GCSViews/FlightPlanner.Designer.cs:1355` — `Click`; Планировщик или генератор маршрута.
+- Save WP File: `GCSViews/FlightPlanner.Designer.cs:1361` — `Click`; Планировщик или генератор маршрута.
+- Load KML File: `GCSViews/FlightPlanner.Designer.cs:1367` — `Click`; Планировщик или генератор маршрута.
+- Load SHP File: `GCSViews/FlightPlanner.Designer.cs:1373` — `Click`; Планировщик или генератор маршрута.
+- Add: `GCSViews/FlightPlanner.Designer.cs:1388` — `Click`; Планировщик или генератор маршрута.
+- Delete: `GCSViews/FlightPlanner.Designer.cs:1394` — `Click`; Планировщик или генератор маршрута.
+- Edit: `GCSViews/FlightPlanner.Designer.cs:1400` — `Click`; Планировщик или генератор маршрута.
+- Tracker Home: `GCSViews/FlightPlanner.Designer.cs:1406` — `Click`; Планировщик или генератор маршрута.
+- Modify Alt: `GCSViews/FlightPlanner.Designer.cs:1412` — `Click`; Планировщик или генератор маршрута.
+- Enter UTM Coord: `GCSViews/FlightPlanner.Designer.cs:1418` — `Click`; Планировщик или генератор маршрута.
+- Switch Docking: `GCSViews/FlightPlanner.Designer.cs:1424` — `Click`; Планировщик или генератор маршрута.
+- Set Home Here: `GCSViews/FlightPlanner.Designer.cs:1430` — `Click`; Планировщик или генератор маршрута.
+- Добавить точку полигона: `GCSViews/FlightPlanner.Designer.cs:1436` — `Click`; Планировщик или генератор маршрута.
+- Стереть полигон: `GCSViews/FlightPlanner.Designer.cs:1442` — `Click`; Планировщик или генератор маршрута.
+- Save Polygon: `GCSViews/FlightPlanner.Designer.cs:1448` — `Click`; Планировщик или генератор маршрута.
+- Load Polygon: `GCSViews/FlightPlanner.Designer.cs:1454` — `Click`; Планировщик или генератор маршрута.
+- From SHP: `GCSViews/FlightPlanner.Designer.cs:1460` — `Click`; Планировщик или генератор маршрута.
+- Area: `GCSViews/FlightPlanner.Designer.cs:1466` — `Click`; Планировщик или генератор маршрута.
+- Fence Inclusion: `GCSViews/FlightPlanner.Designer.cs:1472` — `Click`; Планировщик или генератор маршрута.
+- Fence Exclusion: `GCSViews/FlightPlanner.Designer.cs:1478` — `Click`; Планировщик или генератор маршрута.
+- From Current Waypoints: `GCSViews/FlightPlanner.Designer.cs:1517` — `Click`; Планировщик или генератор маршрута.
+- Offset Polygon: `GCSViews/FlightPlanner.Designer.cs:1523` — `Click`; Планировщик или генератор маршрута.
+- Zoom to Vehicle: `GCSViews/FlightPlanner.Designer.cs:1553` — `Click`; Планировщик или генератор маршрута.
+- Zoom to Mission: `GCSViews/FlightPlanner.Designer.cs:1559` — `Click`; Планировщик или генератор маршрута.
+- Zoom to Home: `GCSViews/FlightPlanner.Designer.cs:1565` — `Click`; Планировщик или генератор маршрута.
+- GDAL Opacity: `GCSViews/FlightPlanner.Designer.cs:1571` — `Click`; Планировщик или генератор маршрута.
+- checkHeader: `GCSViews/FlightPlanner.cs:262` — `CheckedChanged`; Планировщик или генератор маршрута.
+- obj: `GCSViews/FlightPlanner.cs:3699` — `KeyDown`; Планировщик или генератор маршрута.
+- Load Sample Photo: `Grid/GridUI.Designer.cs:608` — `Click`; Планировщик или генератор маршрута.
+- NUM_focallength: `Grid/GridUI.Designer.cs:694` — `ValueChanged`; Планировщик или генератор маршрута.
+- Save: `Grid/GridUI.Designer.cs:726` — `Click`; Планировщик или генератор маршрута.
+- NUM_laps: `Grid/GridUI.Designer.cs:777` — `ValueChanged`; Планировщик или генератор маршрута.
+- Match Perimeter to Polygon: `Grid/GridUI.Designer.cs:784` — `CheckedChanged`; Планировщик или генератор маршрута.
+- NUM_clockwise_laps: `Grid/GridUI.Designer.cs:810` — `ValueChanged`; Планировщик или генератор маршрута.
+- Optimise for Distance: `Grid/GridUI.Designer.cs:833` — `CheckedChanged`; Планировщик или генератор маршрута.
+- NUM_Lane_Dist: `Grid/GridUI.Designer.cs:854` — `ValueChanged`; Планировщик или генератор маршрута.
+- --: `Grid/GridUI.Designer.cs:892` — `Click`; Планировщик или генератор маршрута.
+- +: `Grid/GridUI.Designer.cs:899` — `Click`; Планировщик или генератор маршрута.
+- Unlock from grid: `Grid/GridUI.Designer.cs:906` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Heading Hold: `Grid/GridUI.Designer.cs:913` — `CheckedChanged`; Планировщик или генератор маршрута.
+- NUM_leadin2: `Grid/GridUI.Designer.cs:975` — `ValueChanged`; Планировщик или генератор маршрута.
+- Spiral: `Grid/GridUI.Designer.cs:982` — `Click`; Планировщик или генератор маршрута.
+- Corridor: `Grid/GridUI.Designer.cs:989` — `Click`; Планировщик или генератор маршрута.
+- num_corridorwidth: `Grid/GridUI.Designer.cs:1016` — `ValueChanged`; Планировщик или генератор маршрута.
+- Cross Grid: `Grid/GridUI.Designer.cs:1023` — `Click`; Планировщик или генератор маршрута.
+- NUM_leadin: `Grid/GridUI.Designer.cs:1044` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_overshoot2: `Grid/GridUI.Designer.cs:1060` — `ValueChanged`; Планировщик или генератор маршрута.
+- CMB_startfrom: `Grid/GridUI.Designer.cs:1082` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- num_overlap: `Grid/GridUI.Designer.cs:1094` — `ValueChanged`; Планировщик или генератор маршрута.
+- num_sidelap: `Grid/GridUI.Designer.cs:1106` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_overshoot: `Grid/GridUI.Designer.cs:1127` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_Distance: `Grid/GridUI.Designer.cs:1154` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_spacing: `Grid/GridUI.Designer.cs:1170` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_split: `Grid/GridUI.Designer.cs:1231` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_UpDownFlySpeed: `Grid/GridUI.Designer.cs:1275` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_angle: `Grid/GridUI.Designer.cs:1296` — `ValueChanged`; Планировщик или генератор маршрута.
+- CMB_camera: `Grid/GridUI.Designer.cs:1303` — `SelectedIndexChanged`; Планировщик или генератор маршрута.
+- Camera top facing forward: `Grid/GridUI.Designer.cs:1312` — `CheckedChanged`; Планировщик или генератор маршрута.
+- NUM_altitude: `Grid/GridUI.Designer.cs:1338` — `ValueChanged`; Планировщик или генератор маршрута.
+- Advanced Options: `Grid/GridUI.Designer.cs:1362` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Footprints: `Grid/GridUI.Designer.cs:1369` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Internals: `Grid/GridUI.Designer.cs:1376` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Grid: `Grid/GridUI.Designer.cs:1385` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Markers: `Grid/GridUI.Designer.cs:1394` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Boundary: `Grid/GridUI.Designer.cs:1403` — `CheckedChanged`; Планировщик или генератор маршрута.
+- Accept: `Grid/GridUI.Designer.cs:1410` — `Click`; Планировщик или генератор маршрута.
+- NUM_spacing: `Grid/GridUI.cs:1106` — `ValueChanged`; Планировщик или генератор маршрута.
+- NUM_Distance: `Grid/GridUI.cs:1107` — `ValueChanged`; Планировщик или генератор маршрута.
+
+## Настройка и оборудование: 280
+
+- _tracker.CMB_interface: `Antenna/TrackerGeneric.cs:26` — `SelectedIndexChanged`; Радио или антенна.
+- _tracker.CHK_revpan: `Antenna/TrackerGeneric.cs:33` — `CheckedChanged`; Радио или антенна.
+- _tracker.CHK_revtilt: `Antenna/TrackerGeneric.cs:35` — `CheckedChanged`; Радио или антенна.
+- _tracker.BUT_connect: `Antenna/TrackerGeneric.cs:37` — `Click`; Радио или антенна.
+- _tracker.BUT_find: `Antenna/TrackerGeneric.cs:49` — `Click`; Радио или антенна.
+- Refresh Params: `GCSViews/ConfigurationView/ConfigADSB.Designer.cs:56` — `Click`; Страница ConfigurationView.
+- Write Params: `GCSViews/ConfigurationView/ConfigADSB.Designer.cs:63` — `Click`; Страница ConfigurationView.
+- Find: `GCSViews/ConfigurationView/ConfigADSB.Designer.cs:70` — `Click`; Страница ConfigurationView.
+- Save: `GCSViews/ConfigurationView/ConfigADSB.Designer.cs:97` — `Click`; Страница ConfigurationView.
+- Save: `GCSViews/ConfigurationView/ConfigADSB.Designer.cs:104` — `Click`; Страница ConfigurationView.
+- BUT_rerequestparams: `GCSViews/ConfigurationView/ConfigADSB.cs:153` — `Click`; Страница ConfigurationView.
+- BUT_writePIDS: `GCSViews/ConfigurationView/ConfigADSB.cs:154` — `Click`; Страница ConfigurationView.
+- rangeControl: `GCSViews/ConfigurationView/ConfigADSB.cs:527` — `ValueChanged`; Страница ConfigurationView.
+- bitmask: `GCSViews/ConfigurationView/ConfigADSB.cs:564` — `ValueChanged`; Страница ConfigurationView.
+- valueControl: `GCSViews/ConfigurationView/ConfigADSB.cs:603` — `ValueChanged`; Страница ConfigurationView.
+- Calibrate Accel: `GCSViews/ConfigurationView/ConfigAccelerometerCalibration.Designer.cs:67` — `Click`; Страница ConfigurationView.
+- Calibrate Level: `GCSViews/ConfigurationView/ConfigAccelerometerCalibration.Designer.cs:85` — `Click`; Страница ConfigurationView.
+- Simple Accel Cal: `GCSViews/ConfigurationView/ConfigAccelerometerCalibration.Designer.cs:93` — `Click`; Страница ConfigurationView.
+- MAVLink Inspector: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:73` — `Click`; Страница ConfigurationView.
+- Warning Manager: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:80` — `Click`; Страница ConfigurationView.
+- Proximity: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:87` — `Click`; Страница ConfigurationView.
+- Mavlink Signing: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:94` — `Click`; Страница ConfigurationView.
+- Mavlink Mirror: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:101` — `Click`; Страница ConfigurationView.
+- NMEA: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:108` — `Click`; Страница ConfigurationView.
+- Support Proxy: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:151` — `Click`; Страница ConfigurationView.
+- Spectrogram: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:158` — `Click`; Страница ConfigurationView.
+- FFT: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:165` — `Click`; Страница ConfigurationView.
+- Follow Me: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:207` — `Click`; Страница ConfigurationView.
+- Param gen: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:224` — `Click`; Страница ConfigurationView.
+- Moving Base: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:236` — `Click`; Страница ConfigurationView.
+- Anon Log: `GCSViews/ConfigurationView/ConfigAdvanced.Designer.cs:243` — `Click`; Страница ConfigurationView.
+- Test: `GCSViews/ConfigurationView/ConfigAntennaTracker.Designer.cs:184` — `Click`; Страница ConfigurationView.
+- Test: `GCSViews/ConfigurationView/ConfigAntennaTracker.Designer.cs:293` — `Click`; Страница ConfigurationView.
+- ROLL_INT_LIM: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:288` — `ValueChanged`; Страница ConfigurationView.
+- PITCH_INT_LIM: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:361` — `ValueChanged`; Страница ConfigurationView.
+- HDG_KI: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:531` — `ValueChanged`; Страница ConfigurationView.
+- Read Flash: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:872` — `Click`; Страница ConfigurationView.
+- Write Flash: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:879` — `Click`; Страница ConfigurationView.
+- Refresh Params: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:886` — `Click`; Страница ConfigurationView.
+- Write Params: `GCSViews/ConfigurationView/ConfigAteryx.Designer.cs:893` — `Click`; Страница ConfigurationView.
+- Zero Attitude: `GCSViews/ConfigurationView/ConfigAteryxSensors.Designer.cs:48` — `Click`; Страница ConfigurationView.
+- Zero Pressure: `GCSViews/ConfigurationView/ConfigAteryxSensors.Designer.cs:56` — `Click`; Страница ConfigurationView.
+- CMB_batmonsensortype: `GCSViews/ConfigurationView/ConfigBatteryMonitoring.Designer.cs:87` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_batmontype: `GCSViews/ConfigurationView/ConfigBatteryMonitoring.Designer.cs:118` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_HWVersion: `GCSViews/ConfigurationView/ConfigBatteryMonitoring.Designer.cs:151` — `SelectedIndexChanged`; Страница ConfigurationView.
+- MP Alert on Low Battery: `GCSViews/ConfigurationView/ConfigBatteryMonitoring.Designer.cs:168` — `CheckedChanged`; Страница ConfigurationView.
+- MP Alert on Low Battery: `GCSViews/ConfigurationView/ConfigBatteryMonitoring2.Designer.cs:113` — `CheckedChanged`; Страница ConfigurationView.
+- BUT_compassmot: `GCSViews/ConfigurationView/ConfigCompassMot.Designer.cs:49` — `Click`; Страница ConfigurationView.
+- but_upfw: `GCSViews/ConfigurationView/ConfigCubeID.Designer.cs:52` — `Click`; Страница ConfigurationView.
+- but_customfw: `GCSViews/ConfigurationView/ConfigCubeID.Designer.cs:137` — `Click`; Страница ConfigurationView.
+- menu_parameters: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:128` — `Click`; Страница ConfigurationView.
+- menu_restart: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:134` — `Click`; Страница ConfigurationView.
+- menu_update: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:140` — `Click`; Страница ConfigurationView.
+- menu_updatebeta: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:146` — `Click`; Страница ConfigurationView.
+- menu_passthrough: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:152` — `Click`; Страница ConfigurationView.
+- menu_passthrough4: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:158` — `Click`; Страница ConfigurationView.
+- but_uavcaninspector: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:179` — `Click`; Страница ConfigurationView.
+- but_filter: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:450` — `Click`; Страница ConfigurationView.
+- but_stats: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:461` — `Click`; Страница ConfigurationView.
+- cmb_interfacetype: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:470` — `SelectedIndexChanged`; Страница ConfigurationView.
+- but_connect: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:490` — `Click`; Страница ConfigurationView.
+- myDataGridView1: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:518` — `CellClick`; Страница ConfigurationView.
+- CHK_checkupdate: `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:607` — `CheckedChanged`; Страница ConfigurationView.
+- prd.btnCancel: `GCSViews/ConfigurationView/ConfigDroneCAN.cs:352` — `Click`; Страница ConfigurationView.
+- prd.btnCancel: `GCSViews/ConfigurationView/ConfigDroneCAN.cs:584` — `Click`; Страница ConfigurationView.
+- prd.btnCancel: `GCSViews/ConfigurationView/ConfigDroneCAN.cs:643` — `Click`; Страница ConfigurationView.
+- cball: `GCSViews/ConfigurationView/ConfigDroneCAN.cs:927` — `CheckedChanged`; Страница ConfigurationView.
+- cb: `GCSViews/ConfigurationView/ConfigDroneCAN.cs:953` — `CheckedChanged`; Страница ConfigurationView.
+- Calibrate ESCs: `GCSViews/ConfigurationView/ConfigESCCalibration.Designer.cs:83` — `Click`; Страница ConfigurationView.
+- INS_LOG_BAT_CNT: `GCSViews/ConfigurationView/ConfigFFT.cs:46` — `ValueChanged`; Страница ConfigurationView.
+- but_fft: `GCSViews/ConfigurationView/ConfigFFT.cs:116` — `Click`; Страница ConfigurationView.
+- Wiki: `GCSViews/ConfigurationView/ConfigFailSafe.Designer.cs:125` — `LinkClicked`; Страница ConfigurationView.
+- CMB_fmode6: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:179` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_fmode5: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:194` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_fmode4: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:209` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_fmode3: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:224` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_fmode2: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:239` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_fmode1: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:254` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Save Modes: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:261` — `Click`; Страница ConfigurationView.
+- Simple and Super Simple description: `GCSViews/ConfigurationView/ConfigFlightModes.Designer.cs:341` — `LinkClicked`; Страница ConfigurationView.
+- radioButton_Plus: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:80` — `CheckedChanged`; Страница ConfigurationView.
+- radioButton_X: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:88` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxPlus: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:107` — `Click`; Страница ConfigurationView.
+- pictureBoxX: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:116` — `Click`; Страница ConfigurationView.
+- radioButton_V: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:129` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxV: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:138` — `Click`; Страница ConfigurationView.
+- radioButton_H: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:151` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxH: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:160` — `Click`; Страница ConfigurationView.
+- radioButton_Y: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:178` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxY: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:187` — `Click`; Страница ConfigurationView.
+- radioButton_VTail: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:232` — `CheckedChanged`; Страница ConfigurationView.
+- OctaQuad: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:264` — `CheckedChanged`; Страница ConfigurationView.
+- Tri: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:275` — `CheckedChanged`; Страница ConfigurationView.
+- Heli: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:286` — `CheckedChanged`; Страница ConfigurationView.
+- Y6: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:297` — `CheckedChanged`; Страница ConfigurationView.
+- Octa: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:308` — `CheckedChanged`; Страница ConfigurationView.
+- Hexa: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:319` — `CheckedChanged`; Страница ConfigurationView.
+- Quad: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:330` — `CheckedChanged`; Страница ConfigurationView.
+- Undefined: `GCSViews/ConfigurationView/ConfigFrameClassType.Designer.cs:340` — `CheckedChanged`; Страница ConfigurationView.
+- radioButton_Plus: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:73` — `CheckedChanged`; Страница ConfigurationView.
+- radioButton_X: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:81` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxPlus: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:100` — `Click`; Страница ConfigurationView.
+- pictureBoxX: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:109` — `Click`; Страница ConfigurationView.
+- radioButton_V: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:122` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxV: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:131` — `Click`; Страница ConfigurationView.
+- radioButton_H: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:144` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxH: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:153` — `Click`; Страница ConfigurationView.
+- radioButton_Y: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:171` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxY: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:180` — `Click`; Страница ConfigurationView.
+- radioButton_VTail: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:236` — `CheckedChanged`; Страница ConfigurationView.
+- pictureBoxVTail: `GCSViews/ConfigurationView/ConfigFrameType.Designer.cs:244` — `Click`; Страница ConfigurationView.
+- myDataGridView1: `GCSViews/ConfigurationView/ConfigGPSOrder.Designer.cs:99` — `CellContentClick`; Страница ConfigurationView.
+- Enable: `GCSViews/ConfigurationView/ConfigHWAirspeed.Designer.cs:52` — `CheckedChanged`; Страница ConfigurationView.
+- Save Settings: `GCSViews/ConfigurationView/ConfigHWBT.Designer.cs:71` — `Click`; Страница ConfigurationView.
+- Start Enumeration: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:72` — `Click`; Страница ConfigurationView.
+- Stop Enumeration: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:79` — `Click`; Страница ConfigurationView.
+- Save All Config: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:86` — `Click`; Страница ConfigurationView.
+- Reset config: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:93` — `Click`; Страница ConfigurationView.
+- Factory Reset: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:100` — `CheckedChanged`; Страница ConfigurationView.
+- mavlinkComboBox_can: `GCSViews/ConfigurationView/ConfigHWCAN.Designer.cs:110` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Declination WebSite: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:100` — `LinkClicked`; Страница ConfigurationView.
+- Obtain declination automatically: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:113` — `CheckedChanged`; Страница ConfigurationView.
+- Youtube Example: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:131` — `LinkClicked`; Страница ConfigurationView.
+- Accept: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:246` — `Click`; Страница ConfigurationView.
+- Cancel: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:253` — `Click`; Страница ConfigurationView.
+- Start: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:260` — `Click`; Страница ConfigurationView.
+- Live Calibration: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:279` — `Click`; Страница ConfigurationView.
+- Automatically learn offsets: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:323` — `CheckedChanged`; Страница ConfigurationView.
+- Externally mounted: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:354` — `CheckedChanged`; Страница ConfigurationView.
+- Use this compass: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:364` — `CheckedChanged`; Страница ConfigurationView.
+- Externally mounted: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:404` — `CheckedChanged`; Страница ConfigurationView.
+- Use this compass: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:414` — `CheckedChanged`; Страница ConfigurationView.
+- Externally mounted: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:454` — `CheckedChanged`; Страница ConfigurationView.
+- Use this compass: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:464` — `CheckedChanged`; Страница ConfigurationView.
+- APM and External Compass: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:480` — `Click`; Страница ConfigurationView.
+- APM2.5 (Internal Compass): `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:487` — `Click`; Страница ConfigurationView.
+- Pixhawk/PX4: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:494` — `Click`; Страница ConfigurationView.
+- Large Vehicle MagCal: `GCSViews/ConfigurationView/ConfigHWCompass.Designer.cs:501` — `Click`; Страница ConfigurationView.
+- BUT_OBmagcalaccept: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:284` — `Click`; Страница ConfigurationView.
+- BUT_OBmagcalcancel: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:296` — `Click`; Страница ConfigurationView.
+- BUT_OBmagcalstart: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:307` — `Click`; Страница ConfigurationView.
+- but_largemagcal: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:331` — `Click`; Страница ConfigurationView.
+- but_reboot: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:350` — `Click`; Страница ConfigurationView.
+- myDataGridView1: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:446` — `CellContentClick`; Страница ConfigurationView.
+- but_missing: `GCSViews/ConfigurationView/ConfigHWCompass2.Designer.cs:549` — `Click`; Страница ConfigurationView.
+- Enable Telemetry: `GCSViews/ConfigurationView/ConfigHWOSD.Designer.cs:69` — `Click`; Страница ConfigurationView.
+- DROP_optflowtype: `GCSViews/ConfigurationView/ConfigHWOptFlow.Designer.cs:228` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Enable: `GCSViews/ConfigurationView/ConfigHWOptFlow.Designer.cs:238` — `CheckedChanged`; Страница ConfigurationView.
+- Focus Mode: `GCSViews/ConfigurationView/ConfigHWPX4Flow.Designer.cs:72` — `Click`; Страница ConfigurationView.
+- mavlinkComboBoxServoNum: `GCSViews/ConfigurationView/ConfigHWParachute.Designer.cs:111` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_sonartype: `GCSViews/ConfigurationView/ConfigHWRangeFinder.Designer.cs:58` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Save Settings: `GCSViews/ConfigurationView/ConfigHWesp8266.Designer.cs:84` — `Click`; Страница ConfigurationView.
+- Reset to Defaults: `GCSViews/ConfigurationView/ConfigHWesp8266.Designer.cs:155` — `Click`; Страница ConfigurationView.
+- Client Mode: `GCSViews/ConfigurationView/ConfigHWesp8266.Designer.cs:167` — `CheckedChanged`; Страница ConfigurationView.
+- Please click here to see your motor numbers, scroll to the bottom of the page: `GCSViews/ConfigurationView/ConfigMotorTest.Designer.cs:80` — `LinkClicked`; Страница ConfigurationView.
+- Set Motor Spin Min: `GCSViews/ConfigurationView/ConfigMotorTest.Designer.cs:131` — `Click`; Страница ConfigurationView.
+- Set Motor Spin Arm: `GCSViews/ConfigurationView/ConfigMotorTest.Designer.cs:144` — `Click`; Страница ConfigurationView.
+- but: `GCSViews/ConfigurationView/ConfigMotorTest.cs:56` — `Click`; Страница ConfigurationView.
+- but: `GCSViews/ConfigurationView/ConfigMotorTest.cs:87` — `Click`; Страница ConfigurationView.
+- but: `GCSViews/ConfigurationView/ConfigMotorTest.cs:96` — `Click`; Страница ConfigurationView.
+- but: `GCSViews/ConfigurationView/ConfigMotorTest.cs:105` — `Click`; Страница ConfigurationView.
+- Wiki: `GCSViews/ConfigurationView/ConfigMount.designer.cs:198` — `LinkClicked`; Страница ConfigurationView.
+- mavlinkComboBoxTilt: `GCSViews/ConfigurationView/ConfigMount.designer.cs:326` — `SelectedIndexChanged`; Страница ConfigurationView.
+- mavlinkComboBoxRoll: `GCSViews/ConfigurationView/ConfigMount.designer.cs:334` — `SelectedIndexChanged`; Страница ConfigurationView.
+- mavlinkComboBoxPan: `GCSViews/ConfigurationView/ConfigMount.designer.cs:342` — `SelectedIndexChanged`; Страница ConfigurationView.
+- CMB_shuttertype: `GCSViews/ConfigurationView/ConfigMount.designer.cs:953` — `SelectedIndexChanged`; Страница ConfigurationView.
+- btnWrite: `GCSViews/ConfigurationView/ConfigOSD.cs:72` — `Click`; Страница ConfigurationView.
+- btnDiscardChanges: `GCSViews/ConfigurationView/ConfigOSD.cs:73` — `Click`; Страница ConfigurationView.
+- btnRefreshParameters: `GCSViews/ConfigurationView/ConfigOSD.cs:74` — `Click`; Страница ConfigurationView.
+- btnOsd56ItemsSetup: `GCSViews/ConfigurationView/ConfigOSD.cs:75` — `Click`; Страница ConfigurationView.
+- *NOTE* Please click connect above: `GCSViews/ConfigurationView/ConfigREPL.Designer.cs:44` — `KeyDown`; Страница ConfigurationView.
+- Connect: `GCSViews/ConfigurationView/ConfigREPL.Designer.cs:52` — `Click`; Страница ConfigurationView.
+- Disconnect: `GCSViews/ConfigurationView/ConfigREPL.Designer.cs:59` — `Click`; Страница ConfigurationView.
+- Bind DSM8: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:113` — `Click`; Страница ConfigurationView.
+- Bind DSMX: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:120` — `Click`; Страница ConfigurationView.
+- Bind DSM2: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:127` — `Click`; Страница ConfigurationView.
+- Calibrate Radio: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:134` — `Click`; Страница ConfigurationView.
+- CHK_revthr: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:410` — `CheckedChanged`; Страница ConfigurationView.
+- CHK_revyaw: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:420` — `CheckedChanged`; Страница ConfigurationView.
+- CHK_revpitch: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:430` — `CheckedChanged`; Страница ConfigurationView.
+- CHK_revroll: `GCSViews/ConfigurationView/ConfigRadioInput.Designer.cs:440` — `CheckedChanged`; Страница ConfigurationView.
+- but_firmware: `GCSViews/ConfigurationView/ConfigSecure.Designer.cs:160` — `Click`; Страница ConfigurationView.
+- but_dfu: `GCSViews/ConfigurationView/ConfigSecure.Designer.cs:171` — `Click`; Страница ConfigurationView.
+- but_bootloader: `GCSViews/ConfigurationView/ConfigSecure.Designer.cs:182` — `Click`; Страница ConfigurationView.
+- but_login: `GCSViews/ConfigurationView/ConfigSecure.Designer.cs:192` — `Click`; Страница ConfigurationView.
+- but_getsn: `GCSViews/ConfigurationView/ConfigSecure.Designer.cs:203` — `Click`; Страница ConfigurationView.
+- cmb: `GCSViews/ConfigurationView/ConfigSerial.cs:254` — `SelectedIndexChanged`; Страница ConfigurationView.
+- cmb: `GCSViews/ConfigurationView/ConfigSerial.cs:291` — `SelectedIndexChanged`; Страница ConfigurationView.
+- optionsControl: `GCSViews/ConfigurationView/ConfigSerial.cs:327` — `Click`; Страница ConfigurationView.
+- mcb: `GCSViews/ConfigurationView/ConfigSerial.cs:342` — `ValueChanged`; Страница ConfigurationView.
+- CMB_serialport: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:132` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Inject MSG Type: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:173` — `CheckedChanged`; Страница ConfigurationView.
+- Automatically Configure Receiver: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:187` — `CheckedChanged`; Страница ConfigurationView.
+- Galileo: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:241` — `Click`; Страница ConfigurationView.
+- BeiDou: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:251` — `Click`; Страница ConfigurationView.
+- GLONASS: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:261` — `Click`; Страница ConfigurationView.
+- GPS: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:271` — `Click`; Страница ConfigurationView.
+- cmb_septentriortcmamount: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:321` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Fixed Position: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:334` — `Click`; Страница ConfigurationView.
+- M8P fw 130+/F9P: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:387` — `CheckedChanged`; Страница ConfigurationView.
+- rtcm0000 rtcm0000: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:510` — `Click`; Страница ConfigurationView.
+- comboBoxConfigType: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:621` — `SelectedIndexChanged`; Страница ConfigurationView.
+- Set Interval: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:634` — `Click`; Страница ConfigurationView.
+- Set Position: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:642` — `Click`; Страница ConfigurationView.
+- Restart: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:651` — `Click`; Страница ConfigurationView.
+- Save Current Position: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:660` — `Click`; Страница ConfigurationView.
+- Connect: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:668` — `Click`; Страница ConfigurationView.
+- dg_basepos: `GCSViews/ConfigurationView/ConfigSerialInjectGPS.Designer.cs:706` — `CellContentClick`; Страница ConfigurationView.
+- ВНИМАНИЕ! Вы должны переподключиться и передвинуть переключатель для работы с другими вкладками.: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:50` — `Click`; Страница ConfigurationView.
+- ВНИМАНИЕ! Вы должны переподключиться и передвинуть переключатель для работы с другими вкладками.: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:51` — `KeyDown`; Страница ConfigurationView.
+- Показать настройки: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:59` — `Click`; Страница ConfigurationView.
+- Настр. Радио: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:66` — `Click`; Страница ConfigurationView.
+- Тесты: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:73` — `Click`; Страница ConfigurationView.
+- Скачать Лог: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:80` — `Click`; Страница ConfigurationView.
+- Смотреть Лог: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:87` — `Click`; Страница ConfigurationView.
+- Connect: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:94` — `Click`; Страница ConfigurationView.
+- Disconnect: `GCSViews/ConfigurationView/ConfigTerminal.Designer.cs:101` — `Click`; Страница ConfigurationView.
+- H1: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:225` — `CheckedChanged`; Страница ConfigurationView.
+- Test: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1079` — `Click`; Страница ConfigurationView.
+- Min: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1086` — `Click`; Страница ConfigurationView.
+- Zero: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1093` — `Click`; Страница ConfigurationView.
+- Max: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1100` — `Click`; Страница ConfigurationView.
+- Manual: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1107` — `Click`; Страница ConfigurationView.
+- Active: `GCSViews/ConfigurationView/ConfigTradHeli.Designer.cs:1114` — `Click`; Страница ConfigurationView.
+- button: `GCSViews/ConfigurationView/ConfigUserDefined.cs:53` — `Click`; Страница ConfigurationView.
+- numericUpDownpwmmin: `Joystick/Joy_Button_axis.Designer.cs:60` — `ValueChanged`; Джойстик.
+- numericUpDownpwmmax: `Joystick/Joy_Button_axis.Designer.cs:101` — `ValueChanged`; Джойстик.
+- comboBox1: `Joystick/Joy_ChangeMode.cs:20` — `SelectedIndexChanged`; Джойстик.
+- numericUpDown1: `Joystick/Joy_Do_Repeat_Relay.Designer.cs:62` — `ValueChanged`; Джойстик.
+- numericUpDown2: `Joystick/Joy_Do_Repeat_Relay.Designer.cs:79` — `ValueChanged`; Джойстик.
+- numericUpDown3: `Joystick/Joy_Do_Repeat_Relay.Designer.cs:96` — `ValueChanged`; Джойстик.
+- numericUpDown1: `Joystick/Joy_Do_Repeat_Servo.Designer.cs:60` — `ValueChanged`; Джойстик.
+- numericUpDown2: `Joystick/Joy_Do_Repeat_Servo.Designer.cs:92` — `ValueChanged`; Джойстик.
+- numericUpDown3: `Joystick/Joy_Do_Repeat_Servo.Designer.cs:109` — `ValueChanged`; Джойстик.
+- numericUpDown4: `Joystick/Joy_Do_Repeat_Servo.Designer.cs:126` — `ValueChanged`; Джойстик.
+- numericUpDown1: `Joystick/Joy_Do_Set_Relay.Designer.cs:47` — `ValueChanged`; Джойстик.
+- numericUpDownservono: `Joystick/Joy_Do_Set_Servo.Designer.cs:45` — `ValueChanged`; Джойстик.
+- numericUpDownpwm: `Joystick/Joy_Do_Set_Servo.Designer.cs:86` — `ValueChanged`; Джойстик.
+- comboBox1: `Joystick/Joy_Mount_Mode.cs:31` — `SelectedIndexChanged`; Джойстик.
+- BUT_detch: `Joystick/JoystickAxis.cs:109` — `Click`; Джойстик.
+- revCH: `Joystick/JoystickAxis.cs:120` — `CheckedChanged`; Джойстик.
+- CMB_CH: `Joystick/JoystickAxis.cs:169` — `SelectedIndexChanged`; Джойстик.
+- CMB_joysticks: `Joystick/JoystickSetup.Designer.cs:57` — `SelectedIndexChanged`; Джойстик.
+- CMB_joysticks: `Joystick/JoystickSetup.Designer.cs:58` — `Click`; Джойстик.
+- Elevons: `Joystick/JoystickSetup.Designer.cs:95` — `CheckedChanged`; Джойстик.
+- Включить: `Joystick/JoystickSetup.Designer.cs:103` — `Click`; Джойстик.
+- Сохранить: `Joystick/JoystickSetup.Designer.cs:111` — `Click`; Джойстик.
+- Manual Control: `Joystick/JoystickSetup.Designer.cs:123` — `CheckedChanged`; Джойстик.
+- Export: `Joystick/JoystickSetup.Designer.cs:131` — `Click`; Джойстик.
+- Import: `Joystick/JoystickSetup.Designer.cs:139` — `Click`; Джойстик.
+- butnumberlist: `Joystick/JoystickSetup.cs:394` — `SelectedIndexChanged`; Джойстик.
+- but_detect: `Joystick/JoystickSetup.cs:402` — `Click`; Джойстик.
+- cmbaction: `Joystick/JoystickSetup.cs:425` — `SelectedIndexChanged`; Джойстик.
+- but_settings: `Joystick/JoystickSetup.cs:431` — `Click`; Джойстик.
+- Progressbar: `Radio/Sikradio.Designer.cs:226` — `Click`; Радио или антенна.
+- Status Leds: `Radio/Sikradio.Designer.cs:241` — `LinkClicked`; Радио или антенна.
+- Random: `Radio/Sikradio.Designer.cs:1074` — `Click`; Радио или антенна.
+- Upload Firmware (custom): `Radio/Sikradio.Designer.cs:1728` — `Click`; Радио или антенна.
+- Reset to Defaults: `Radio/Sikradio.Designer.cs:1735` — `Click`; Радио или антенна.
+- Load from File...: `Radio/Sikradio.Designer.cs:1742` — `Click`; Радио или антенна.
+- Save to File...: `Radio/Sikradio.Designer.cs:1749` — `Click`; Радио или антенна.
+- Set PPM Fail Safe: `Radio/Sikradio.Designer.cs:1757` — `Click`; Радио или антенна.
+- Set PPM Fail Safe: `Radio/Sikradio.Designer.cs:1765` — `Click`; Радио или антенна.
+- Save Settings: `Radio/Sikradio.Designer.cs:1772` — `Click`; Радио или антенна.
+- Load Settings: `Radio/Sikradio.Designer.cs:1779` — `Click`; Радио или антенна.
+- Upload Firmware (standard): `Radio/Sikradio.Designer.cs:1786` — `Click`; Радио или антенна.
+- Copy required to remote: `Radio/Sikradio.Designer.cs:1793` — `Click`; Радио или антенна.
+- Save to File...: `Radio/Sikradio.Designer.cs:1800` — `Click`; Радио или антенна.
+- Load from File...: `Radio/Sikradio.Designer.cs:1807` — `Click`; Радио или антенна.
+- CMB_SerialPort: `SikRadio/Config.Designer.cs:59` — `SelectedIndexChanged`; Радио или антенна.
+- CMB_SerialPort: `SikRadio/Config.Designer.cs:60` — `Click`; Радио или антенна.
+- CMB_Baudrate: `SikRadio/Config.Designer.cs:79` — `SelectedIndexChanged`; Радио или антенна.
+- Settings: `SikRadio/Config.Designer.cs:134` — `Click`; Радио или антенна.
+- Terminal: `SikRadio/Config.Designer.cs:140` — `Click`; Радио или антенна.
+- RSSI: `SikRadio/Config.Designer.cs:146` — `Click`; Радио или антенна.
+- Help: `SikRadio/Config.Designer.cs:160` — `Click`; Радио или антенна.
+- Project Page: `SikRadio/Config.Designer.cs:166` — `Click`; Радио или антенна.
+- Connect: `SikRadio/Config.Designer.cs:173` — `Click`; Радио или антенна.
+- TXT_terminal: `SikRadio/Terminal.Designer.cs:49` — `Click`; Радио или антенна.
+- TXT_terminal: `SikRadio/Terminal.Designer.cs:50` — `KeyDown`; Радио или антенна.
+
+## Настройки программы: 62
+
+- CMB_ratesensors: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:158` — `SelectedIndexChanged`; Настройки Mission Planner.
+- GDI+ (old type/no HW acceleration): `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:182` — `CheckedChanged`; Настройки Mission Planner.
+- Load Waypoints on connect?: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:194` — `CheckedChanged`; Настройки Mission Planner.
+- NUM_tracklength: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:225` — `ValueChanged`; Настройки Mission Planner.
+- Alt Warning: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:232` — `CheckedChanged`; Настройки Mission Planner.
+- Reset on USB Connect (toggle DTR): `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:244` — `CheckedChanged`; Настройки Mission Planner.
+- Mavlink Message Debug: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:251` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_raterc: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:280` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_ratestatus: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:324` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_rateposition: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:348` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_rateattitude: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:371` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_speedunits: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:394` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_distunits: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:402` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Battery Warning: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:419` — `CheckedChanged`; Настройки Mission Planner.
+- 30s Interval: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:426` — `CheckedChanged`; Настройки Mission Planner.
+- Mode: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:433` — `CheckedChanged`; Настройки Mission Planner.
+- Waypoint: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:440` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_osdcolor: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:455` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_severity: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:463` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_language: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:471` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Enable Speech: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:483` — `CheckedChanged`; Настройки Mission Planner.
+- Enable HUD Overlay: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:492` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_videosources: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:505` — `SelectedIndexChanged`; Настройки Mission Planner.
+- CMB_videosources: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:506` — `Click`; Настройки Mission Planner.
+- Map is rotated to follow the plane: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:518` — `CheckedChanged`; Настройки Mission Planner.
+- Display in Flightdata: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:532` — `CheckedChanged`; Настройки Mission Planner.
+- Joystick Setup: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:540` — `Click`; Настройки Mission Planner.
+- Stop: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:548` — `Click`; Настройки Mission Planner.
+- Start: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:556` — `Click`; Настройки Mission Planner.
+- Browse: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:574` — `Click`; Настройки Mission Planner.
+- CMB_theme: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:587` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Custom: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:595` — `Click`; Настройки Mission Planner.
+- Arm/Disarm: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:602` — `CheckedChanged`; Настройки Mission Planner.
+- Start/Stop Vario: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:610` — `Click`; Настройки Mission Planner.
+- OptOut Anon Stats: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:617` — `CheckedChanged`; Настройки Mission Planner.
+- Beta Updates: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:624` — `CheckedChanged`; Настройки Mission Planner.
+- Password Protect Config: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:631` — `CheckedChanged`; Настройки Mission Planner.
+- Low Speed: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:638` — `CheckedChanged`; Настройки Mission Planner.
+- Show Airports: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:647` — `CheckedChanged`; Настройки Mission Planner.
+- ADSB: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:654` — `CheckedChanged`; Настройки Mission Planner.
+- TFR's: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:663` — `CheckedChanged`; Настройки Mission Planner.
+- Testing Screen: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:670` — `CheckedChanged`; Настройки Mission Planner.
+- No RC Receiver: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:677` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_Layout: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:685` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Auto Commit Params: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:699` — `CheckedChanged`; Настройки Mission Planner.
+- No Fly: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:708` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_altunits: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:721` — `SelectedIndexChanged`; Настройки Mission Planner.
+- num_gcsid: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:742` — `ValueChanged`; Настройки Mission Planner.
+- Params Download in BackGround: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:754` — `CheckedChanged`; Настройки Mission Planner.
+- Runing on a slow computer: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:761` — `CheckedChanged`; Настройки Mission Planner.
+- Only when Armed: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:768` — `CheckedChanged`; Настройки Mission Planner.
+- cmb_secondarydisplaystyle: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:786` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Display COG: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:793` — `CheckedChanged`; Настройки Mission Planner.
+- Display Heading: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:805` — `CheckedChanged`; Настройки Mission Planner.
+- Display Nav Bearing: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:812` — `CheckedChanged`; Настройки Mission Planner.
+- Display Turn Radius: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:819` — `CheckedChanged`; Настройки Mission Planner.
+- Display Target: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:826` — `CheckedChanged`; Настройки Mission Planner.
+- num_linelength: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:852` — `ValueChanged`; Настройки Mission Planner.
+- Display ToolTip: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:864` — `CheckedChanged`; Настройки Mission Planner.
+- CMB_mapCache: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:872` — `SelectedIndexChanged`; Настройки Mission Planner.
+- Open Map Cache: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:885` — `Click`; Настройки Mission Planner.
+- Disable RTS reset on ESP32 SerialUSB: `GCSViews/ConfigurationView/ConfigPlanner.Designer.cs:892` — `CheckedChanged`; Настройки Mission Planner.
+
+## Оборудование и видео: 48
+
+- close: `Controls/CameraCustomSettingsForm.cs:118` — `Click`; Камера, подвес или видео.
+- refresh: `Controls/CameraCustomSettingsForm.cs:119` — `Click`; Камера, подвес или видео.
+- slider: `Controls/CameraCustomSettingsForm.cs:229` — `ValueChanged`; Камера, подвес или видео.
+- text: `Controls/CameraCustomSettingsForm.cs:245` — `KeyDown`; Камера, подвес или видео.
+- row.Apply: `Controls/CameraCustomSettingsForm.cs:255` — `Click`; Камера, подвес или видео.
+- but_cancel: `Controls/GimbalControlSettingsForm.Designer.cs:91` — `Click`; Камера, подвес или видео.
+- but_save: `Controls/GimbalControlSettingsForm.Designer.cs:103` — `Click`; Камера, подвес или видео.
+- clearKeyButton: `Controls/GimbalControlSettingsForm.cs:79` — `Click`; Камера, подвес или видео.
+- clearClickButton: `Controls/GimbalControlSettingsForm.cs:102` — `Click`; Камера, подвес или видео.
+- clearModifierButton: `Controls/GimbalControlSettingsForm.cs:126` — `Click`; Камера, подвес или видео.
+- decimalUpDown: `Controls/GimbalControlSettingsForm.cs:142` — `ValueChanged`; Камера, подвес или видео.
+- checkbox: `Controls/GimbalControlSettingsForm.cs:153` — `CheckedChanged`; Камера, подвес или видео.
+- VideoBox: `Controls/GimbalVideoControl.Designer.cs:55` — `Click`; Камера, подвес или видео.
+- videoStreamToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:84` — `Click`; Камера, подвес или видео.
+- retractToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:96` — `Click`; Камера, подвес или видео.
+- neutralToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:103` — `Click`; Камера, подвес или видео.
+- pointDownToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:110` — `Click`; Камера, подвес или видео.
+- pointHomeToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:117` — `Click`; Камера, подвес или видео.
+- yawLockToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:124` — `Click`; Камера, подвес или видео.
+- takePictureToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:136` — `Click`; Камера, подвес или видео.
+- startRecordingToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:143` — `Click`; Камера, подвес или видео.
+- stopRecordingToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:150` — `Click`; Камера, подвес или видео.
+- settingsToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:162` — `Click`; Камера, подвес или видео.
+- customSettingsToolStripMenuItem: `Controls/GimbalVideoControl.Designer.cs:169` — `Click`; Камера, подвес или видео.
+- BUT_tlogfile: `Controls/OSDVideo.Designer.cs:96` — `Click`; Камера, подвес или видео.
+- BUT_start: `Controls/OSDVideo.Designer.cs:186` — `Click`; Камера, подвес или видео.
+- BUT_vidfile: `Controls/OSDVideo.Designer.cs:196` — `Click`; Камера, подвес или видео.
+- CHK_fullres: `Controls/OSDVideo.Designer.cs:216` — `CheckedChanged`; Камера, подвес или видео.
+- but: `Controls/Video.cs:50` — `Click`; Камера, подвес или видео.
+- cmb_detectedstreams: `Controls/VideoStreamSelector.Designer.cs:47` — `SelectedIndexChanged`; Камера, подвес или видео.
+- but_launch: `Controls/VideoStreamSelector.Designer.cs:59` — `Click`; Камера, подвес или видео.
+- Set MJPEG source: `GCSViews/FlightData.Designer.cs:499` — `Click`; FlightData: камера или видео.
+- Start Camera: `GCSViews/FlightData.Designer.cs:505` — `Click`; FlightData: камера или видео.
+- Set GStreamer Source: `GCSViews/FlightData.Designer.cs:511` — `Click`; FlightData: камера или видео.
+- HereLink Video: `GCSViews/FlightData.Designer.cs:517` — `Click`; FlightData: камера или видео.
+- GStreamer Stop: `GCSViews/FlightData.Designer.cs:523` — `Click`; FlightData: камера или видео.
+- Video Control: `GCSViews/FlightData.Designer.cs:2106` — `Click`; FlightData: камера или видео.
+- Reset Position: `GCSViews/FlightData.Designer.cs:2166` — `Click`; FlightData: камера или видео.
+- Point Camera Here: `GCSViews/FlightData.Designer.cs:2592` — `Click`; FlightData: камера или видео.
+- Point Camera Coords: `GCSViews/FlightData.Designer.cs:2598` — `Click`; FlightData: камера или видео.
+- Trigger Camera NOW: `GCSViews/FlightData.Designer.cs:2604` — `Click`; FlightData: камера или видео.
+- Camera Overlap: `GCSViews/FlightData.Designer.cs:2643` — `Click`; FlightData: камера или видео.
+- Full Sized: `GCSViews/FlightData.Designer.cs:2664` — `Click`; FlightData: камера или видео.
+- Mini: `GCSViews/FlightData.Designer.cs:2670` — `Click`; FlightData: камера или видео.
+- Pop Out: `GCSViews/FlightData.Designer.cs:2676` — `Click`; FlightData: камера или видео.
+- gimbalVideoShowMiniMap: `GCSViews/FlightData.cs:6737` — `CheckedChanged`; FlightData: камера или видео.
+- gimbalVideoSwapPosition: `GCSViews/FlightData.cs:6742` — `Click`; FlightData: камера или видео.
+- gimbalVideoClose: `GCSViews/FlightData.cs:6753` — `Click`; FlightData: камера или видео.
+
+## Общие элементы: разобрать: 139
+
+- dataGridView1: `Controls/AuthKeys.Designer.cs:55` — `CellContentClick`; Общий компонент; сценарий не установлен.
+- Save: `Controls/AuthKeys.Designer.cs:83` — `Click`; Общий компонент; сценарий не установлен.
+- Add: `Controls/AuthKeys.Designer.cs:91` — `Click`; Общий компонент; сценарий не установлен.
+- Disable Signing: `Controls/AuthKeys.Designer.cs:99` — `Click`; Общий компонент; сценарий не установлен.
+- Low: `Controls/AuxOptions.Designer.cs:52` — `Click`; Общий компонент; сценарий не установлен.
+- High: `Controls/AuxOptions.Designer.cs:70` — `Click`; Общий компонент; сценарий не установлен.
+- Mid: `Controls/AuxOptions.Designer.cs:91` — `Click`; Общий компонент; сценарий не установлен.
+- Connect: `Controls/ConnectionOptions.Designer.cs:49` — `Click`; Общий компонент; сценарий не установлен.
+- Signing: `Controls/ConnectionStats.Designer.cs:205` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- Mavlink 2: `Controls/ConnectionStats.Designer.cs:212` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- Reset: `Controls/ConnectionStats.Designer.cs:219` — `Click`; Общий компонент; сценарий не установлен.
+- Load Params: `Controls/DefaultSettings.Designer.cs:48` — `Click`; Общий компонент; сценарий не установлен.
+- but_doit: `Controls/DevopsUI.Designer.cs:67` — `Click`; Общий компонент; сценарий не установлен.
+- but_test: `Controls/DevopsUI.Designer.cs:251` — `Click`; Общий компонент; сценарий не установлен.
+- cmb_drones: `Controls/DigitalSkyUI.Designer.cs:48` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- cmb_applications: `Controls/DigitalSkyUI.Designer.cs:58` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- but_dlartifact: `Controls/DigitalSkyUI.Designer.cs:79` — `Click`; Общий компонент; сценарий не установлен.
+- but_login: `Controls/DigitalSkyUI.Designer.cs:90` — `Click`; Общий компонент; сценарий не установлен.
+- but_uploadflightlog: `Controls/DigitalSkyUI.Designer.cs:130` — `Click`; Общий компонент; сценарий не установлен.
+- listView1: `Controls/DroneCANFileUI.Designer.cs:118` — `MouseDoubleClick`; Общий компонент; сценарий не установлен.
+- downloadToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:152` — `Click`; Общий компонент; сценарий не установлен.
+- uploadToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:159` — `Click`; Общий компонент; сценарий не установлен.
+- deleteToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:167` — `Click`; Общий компонент; сценарий не установлен.
+- renameToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:175` — `Click`; Общий компонент; сценарий не установлен.
+- newFolderToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:183` — `Click`; Общий компонент; сценарий не установлен.
+- getCRC32ToolStripMenuItem: `Controls/DroneCANFileUI.Designer.cs:191` — `Click`; Общий компонент; сценарий не установлен.
+- Compare Params: `Controls/DroneCANParams.Designer.cs:66` — `Click`; Общий компонент; сценарий не установлен.
+- Refresh Params: `Controls/DroneCANParams.Designer.cs:73` — `Click`; Общий компонент; сценарий не установлен.
+- Write Params: `Controls/DroneCANParams.Designer.cs:80` — `Click`; Общий компонент; сценарий не установлен.
+- Save to file: `Controls/DroneCANParams.Designer.cs:87` — `Click`; Общий компонент; сценарий не установлен.
+- Load from file: `Controls/DroneCANParams.Designer.cs:94` — `Click`; Общий компонент; сценарий не установлен.
+- Commit Params: `Controls/DroneCANParams.Designer.cs:123` — `Click`; Общий компонент; сценарий не установлен.
+- Modified: `Controls/DroneCANParams.Designer.cs:130` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- Reset to Default: `Controls/DroneCANParams.Designer.cs:137` — `Click`; Общий компонент; сценарий не установлен.
+- Params: `Controls/DroneCANParams.Designer.cs:179` — `CellContentClick`; Общий компонент; сценарий не установлен.
+- combo: `Controls/FirmwareSelectionForm.cs:96` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- _grid: `Controls/FirmwareSelectionForm.cs:138` — `CellDoubleClick`; Общий компонент; сценарий не установлен.
+- _upload: `Controls/FirmwareSelectionForm.cs:165` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_updaterate: `Controls/FollowMe.Designer.cs:110` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- BUT_connect: `Controls/FollowMe.Designer.cs:129` — `Click`; Общий компонент; сценарий не установлен.
+- myDataGridView1: `Controls/GMAPCache.cs:90` — `CellClick`; Общий компонент; сценарий не установлен.
+- btn_AddLine: `Controls/MavCommandSelection.Designer.cs:58` — `Click`; Общий компонент; сценарий не установлен.
+- btn_Save: `Controls/MavCommandSelection.Designer.cs:68` — `Click`; Общий компонент; сценарий не установлен.
+- listView1: `Controls/MavFTPUI.Designer.cs:122` — `MouseDoubleClick`; Общий компонент; сценарий не установлен.
+- downloadBurstToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:162` — `Click`; Общий компонент; сценарий не установлен.
+- downloadToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:169` — `Click`; Общий компонент; сценарий не установлен.
+- uploadToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:176` — `Click`; Общий компонент; сценарий не установлен.
+- deleteToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:183` — `Click`; Общий компонент; сценарий не установлен.
+- renameToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:190` — `Click`; Общий компонент; сценарий не установлен.
+- newFolderToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:197` — `Click`; Общий компонент; сценарий не установлен.
+- getCRC32ToolStripMenuItem: `Controls/MavFTPUI.Designer.cs:204` — `Click`; Общий компонент; сценарий не установлен.
+- btnMountFuse: `Controls/MavFTPUI.Designer.cs:237` — `Click`; Общий компонент; сценарий не установлен.
+- base: `Controls/MavlinkCheckBox.cs:97` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk: `Controls/MavlinkCheckBoxBitMask.cs:120` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- base: `Controls/MavlinkComboBox.cs:70` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- base: `Controls/MavlinkComboBox.cs:98` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- base: `Controls/MavlinkComboBox.cs:124` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- this: `Controls/MavlinkNumericUpDown.cs:121` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- numericUpDown1: `Controls/ModifyandSet.Designer.cs:53` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- Set to This: `Controls/ModifyandSet.Designer.cs:60` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_updaterate: `Controls/MovingBase.Designer.cs:112` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- BUT_connect: `Controls/MovingBase.Designer.cs:131` — `Click`; Общий компонент; сценарий не установлен.
+- CHK_updateRallyPnt: `Controls/MovingBase.Designer.cs:142` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- num_minzoom: `Controls/OpenGLtest2.cs:1030` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- num_maxzoom: `Controls/OpenGLtest2.cs:1059` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- chk_fog: `Controls/OpenGLtest2.cs:1089` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- BUT_edit: `Controls/PreFlight/CheckListControl.Designer.cs:47` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_Add: `Controls/PreFlight/CheckListEditor.Designer.cs:75` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_save: `Controls/PreFlight/CheckListEditor.Designer.cs:86` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_Source: `Controls/PreFlight/CheckListInput.cs:92` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- CMB_condition: `Controls/PreFlight/CheckListInput.cs:102` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- NUM_trigger: `Controls/PreFlight/CheckListInput.cs:121` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- but_addchild: `Controls/PreFlight/CheckListInput.cs:140` — `Click`; Общий компонент; сценарий не установлен.
+- but_remove: `Controls/PreFlight/CheckListInput.cs:150` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_colour1: `Controls/PreFlight/CheckListInput.cs:161` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- CMB_colour2: `Controls/PreFlight/CheckListInput.cs:172` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- chk_ele: `Controls/PropagationSettings.cs:110` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_terrain: `Controls/PropagationSettings.cs:119` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_rf: `Controls/PropagationSettings.cs:128` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_dronedist: `Controls/PropagationSettings.cs:137` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_homedist: `Controls/PropagationSettings.cs:146` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_showscale: `Controls/PropagationSettings.cs:182` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- NUM_max: `Controls/PropagationSettings.cs:204` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- Clearance: `Controls/PropagationSettings.cs:236` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- NUM_min: `Controls/PropagationSettings.cs:253` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- CMB_Rotational: `Controls/PropagationSettings.cs:287` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- CMB_Resolution: `Controls/PropagationSettings.cs:306` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- NUM_range: `Controls/PropagationSettings.cs:328` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- NUM_height: `Controls/PropagationSettings.cs:350` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- Tolerance: `Controls/PropagationSettings.cs:372` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- chk_setalt: `Controls/PropagationSettings.cs:381` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- Save CSV: `Controls/RAW_Sensor.Designer.cs:387` — `Click`; Общий компонент; сценарий не установлен.
+- Update Speed: `Controls/RAW_Sensor.Designer.cs:403` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- tabControl: `Controls/RAW_Sensor.Designer.cs:1062` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- Low: `Controls/RelayOptions.Designer.cs:48` — `Click`; Общий компонент; сценарий не установлен.
+- Rename: `Controls/RelayOptions.Designer.cs:61` — `Click`; Общий компонент; сценарий не установлен.
+- High: `Controls/RelayOptions.Designer.cs:69` — `Click`; Общий компонент; сценарий не установлен.
+- Toggle: `Controls/RelayOptions.Designer.cs:76` — `Click`; Общий компонент; сценарий не установлен.
+- submitButton: `Controls/SB.cs:40` — `Click`; Общий компонент; сценарий не установлен.
+- Clear: `Controls/ScriptConsole.Designer.cs:73` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_serialport: `Controls/SerialOutputCoT.Designer.cs:103` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- BTN_clear_TB: `Controls/SerialOutputCoT.Designer.cs:127` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_connect: `Controls/SerialOutputCoT.Designer.cs:217` — `Click`; Общий компонент; сценарий не установлен.
+- CB_advancedMode: `Controls/SerialOutputCoT.Designer.cs:260` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_indent: `Controls/SerialOutputCoT.Designer.cs:274` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- updateRate_numericUpDown: `Controls/SerialOutputCoT.Designer.cs:297` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- Connect: `Controls/SerialOutputMD.Designer.cs:49` — `Click`; Общий компонент; сценарий не установлен.
+- Connect: `Controls/SerialOutputNMEA.Designer.cs:50` — `Click`; Общий компонент; сценарий не установлен.
+- CMB_updaterate: `Controls/SerialOutputNMEA.Designer.cs:81` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- Connect: `Controls/SerialOutputPass.Designer.cs:59` — `Click`; Общий компонент; сценарий не установлен.
+- Write access: `Controls/SerialOutputPass.Designer.cs:82` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- myDataGridView1: `Controls/SerialOutputPass.Designer.cs:96` — `CellContentClick`; Общий компонент; сценарий не установлен.
+- BUT_connect: `Controls/SerialSupportProxy.Designer.cs:137` — `Click`; Общий компонент; сценарий не установлен.
+- Low: `Controls/ServoOptions.Designer.cs:51` — `Click`; Общий компонент; сценарий не установлен.
+- Rename: `Controls/ServoOptions.Designer.cs:64` — `Click`; Общий компонент; сценарий не установлен.
+- High: `Controls/ServoOptions.Designer.cs:72` — `Click`; Общий компонент; сценарий не установлен.
+- Toggle: `Controls/ServoOptions.Designer.cs:91` — `Click`; Общий компонент; сценарий не установлен.
+- Mid: `Controls/ServoOptions.Designer.cs:106` — `Click`; Общий компонент; сценарий не установлен.
+- but_loadlog: `Controls/SpectrogramUI.Designer.cs:53` — `Click`; Общий компонент; сценарий не установлен.
+- cmb_sensor: `Controls/SpectrogramUI.Designer.cs:74` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- num_min: `Controls/SpectrogramUI.Designer.cs:114` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- num_max: `Controls/SpectrogramUI.Designer.cs:137` — `ValueChanged`; Общий компонент; сценарий не установлен.
+- but_redraw: `Controls/SpectrogramUI.Designer.cs:165` — `Click`; Общий компонент; сценарий не установлен.
+- listboxThemeItems: `Controls/ThemeEditor.Designer.cs:56` — `SelectedIndexChanged`; Общий компонент; сценарий не установлен.
+- colorPatch: `Controls/ThemeEditor.Designer.cs:84` — `MouseDoubleClick`; Общий компонент; сценарий не установлен.
+- btnCopy: `Controls/ThemeEditor.Designer.cs:94` — `Click`; Общий компонент; сценарий не установлен.
+- btnPreview: `Controls/ThemeEditor.Designer.cs:104` — `Click`; Общий компонент; сценарий не установлен.
+- btnCancel: `Controls/ThemeEditor.Designer.cs:149` — `Click`; Общий компонент; сценарий не установлен.
+- btnSaveApply: `Controls/ThemeEditor.Designer.cs:159` — `Click`; Общий компонент; сценарий не установлен.
+- btnRestore: `Controls/ThemeEditor.Designer.cs:169` — `Click`; Общий компонент; сценарий не установлен.
+- cbIconSet: `Controls/ThemeEditor.Designer.cs:180` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- chk_mag: `Controls/fftui.Designer.cs:137` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+- but_ISBH: `Controls/fftui.Designer.cs:148` — `Click`; Общий компонент; сценарий не установлен.
+- but_fftimu13: `Controls/fftui.Designer.cs:159` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_accgyrall: `Controls/fftui.Designer.cs:170` — `Click`; Общий компонент; сценарий не установлен.
+- but_accgyr1: `Controls/fftui.Designer.cs:181` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_runwav: `Controls/fftui.Designer.cs:192` — `Click`; Общий компонент; сценарий не установлен.
+- BUT_save: `Controls/paramcompare.Designer.cs:94` — `Click`; Общий компонент; сценарий не установлен.
+- CHK_toggleall: `Controls/paramcompare.Designer.cs:108` — `CheckedChanged`; Общий компонент; сценарий не установлен.
+
+## Параметры и тонкая настройка: 37
+
+- Refresh Params: `GCSViews/ConfigurationView/ConfigArducopter.Designer.cs:1035` — `Click`; Параметры или tuning.
+- Write Params: `GCSViews/ConfigurationView/ConfigArducopter.Designer.cs:1043` — `Click`; Параметры или tuning.
+- Refresh Screen: `GCSViews/ConfigurationView/ConfigArducopter.Designer.cs:1145` — `Click`; Параметры или tuning.
+- Write Params: `GCSViews/ConfigurationView/ConfigArduplane.Designer.cs:859` — `Click`; Параметры или tuning.
+- Refresh Params: `GCSViews/ConfigurationView/ConfigArduplane.Designer.cs:867` — `Click`; Параметры или tuning.
+- Refresh Screen: `GCSViews/ConfigurationView/ConfigArduplane.Designer.cs:999` — `Click`; Параметры или tuning.
+- Write Params: `GCSViews/ConfigurationView/ConfigArdurover.Designer.cs:328` — `Click`; Параметры или tuning.
+- Refresh Params: `GCSViews/ConfigurationView/ConfigArdurover.Designer.cs:335` — `Click`; Параметры или tuning.
+- Refresh Screen: `GCSViews/ConfigurationView/ConfigArdurover.Designer.cs:611` — `Click`; Параметры или tuning.
+- Find: `GCSViews/ConfigurationView/ConfigFriendlyParams.Designer.cs:60` — `Click`; Параметры или tuning.
+- BUT_rerequestparams: `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:153` — `Click`; Параметры или tuning.
+- BUT_writePIDS: `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:154` — `Click`; Параметры или tuning.
+- rangeControl: `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:447` — `ValueChanged`; Параметры или tuning.
+- bitmask: `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:486` — `ValueChanged`; Параметры или tuning.
+- valueControl: `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:525` — `ValueChanged`; Параметры или tuning.
+- btn_docalc: `GCSViews/ConfigurationView/ConfigInitialParams.Designer.cs:148` — `Click`; Параметры или tuning.
+- cmb_batterytype: `GCSViews/ConfigurationView/ConfigInitialParams.Designer.cs:161` — `SelectedIndexChanged`; Параметры или tuning.
+- linkLabel1: `GCSViews/ConfigurationView/ConfigInitialParams.Designer.cs:191` — `LinkClicked`; Параметры или tuning.
+- but_forceparams: `GCSViews/ConfigurationView/ConfigParamLoading.Designer.cs:59` — `Click`; Параметры или tuning.
+- Compare Params: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:81` — `Click`; Параметры или tuning.
+- Refresh Params: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:89` — `Click`; Параметры или tuning.
+- Write Params: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:97` — `Click`; Параметры или tuning.
+- Save to file: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:105` — `Click`; Параметры или tuning.
+- Load from file: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:113` — `Click`; Параметры или tuning.
+- Load Presaved: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:132` — `Click`; Параметры или tuning.
+- CMB_paramfiles: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:139` — `SelectedIndexChanged`; Параметры или tuning.
+- Reset to Default: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:147` — `Click`; Параметры или tuning.
+- Commit Params: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:166` — `Click`; Параметры или tuning.
+- Modified: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:173` — `CheckedChanged`; Параметры или tuning.
+- Refresh Table: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:181` — `Click`; Параметры или tuning.
+- None Default: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:188` — `CheckedChanged`; Параметры или tuning.
+- Params: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:253` — `CellContentClick`; Параметры или tuning.
+- <: `GCSViews/ConfigurationView/ConfigRawParams.Designer.cs:318` — `Click`; Параметры или tuning.
+- optionsControl: `GCSViews/ConfigurationView/ConfigRawParams.cs:1177` — `Click`; Параметры или tuning.
+- mcb: `GCSViews/ConfigurationView/ConfigRawParams.cs:1192` — `ValueChanged`; Параметры или tuning.
+- cmb: `GCSViews/ConfigurationView/ConfigRawParams.cs:1262` — `SelectedIndexChanged`; Параметры или tuning.
+- RNG: `GCSViews/ConfigurationView/ConfigSimplePids.cs:161` — `ValueChanged`; Параметры или tuning.
+
+## Подключение и главное окно: 21
+
+- cmb_sysid: `Controls/ConnectionControl.Designer.cs:90` — `SelectedIndexChanged`; Главное окно или подключение.
+- this: `Controls/ConnectionControl.Designer.cs:102` — `MouseClick`; Главное окно или подключение.
+- linkLabel1: `Controls/ConnectionControl.cs:13` — `Click`; Главное окно или подключение.
+- cmb_sysid: `Controls/ConnectionControl.cs:113` — `SelectedIndexChanged`; Главное окно или подключение.
+- AutoHide: `MainV2.Designer.cs:100` — `Click`; Главное окно или подключение.
+- Full Screen: `MainV2.Designer.cs:107` — `Click`; Главное окно или подключение.
+- Readonly: `MainV2.Designer.cs:114` — `Click`; Главное окно или подключение.
+- Connection Options: `MainV2.Designer.cs:120` — `Click`; Главное окно или подключение.
+- Connection List: `MainV2.Designer.cs:126` — `Click`; Главное окно или подключение.
+- DATA: `MainV2.Designer.cs:134` — `Click`; Главное окно или подключение.
+- PLAN: `MainV2.Designer.cs:142` — `Click`; Главное окно или подключение.
+- SETUP: `MainV2.Designer.cs:150` — `Click`; Главное окно или подключение.
+- CONFIG: `MainV2.Designer.cs:158` — `Click`; Главное окно или подключение.
+- SIMULATION: `MainV2.Designer.cs:166` — `Click`; Главное окно или подключение.
+- HELP: `MainV2.Designer.cs:174` — `Click`; Главное окно или подключение.
+- CONNECT: `MainV2.Designer.cs:183` — `Click`; Главное окно или подключение.
+- MenuArduPilot: `MainV2.Designer.cs:204` — `Click`; Главное окно или подключение.
+- this: `MainV2.Designer.cs:236` — `KeyDown`; Главное окно или подключение.
+- _connectionControl.CMB_serialport: `MainV2.cs:732` — `SelectedIndexChanged`; Главное окно или подключение.
+- _connectionControl.CMB_serialport: `MainV2.cs:733` — `Click`; Главное окно или подключение.
+- _connectionControl.cmb_sysid: `MainV2.cs:734` — `Click`; Главное окно или подключение.
+
+## Полёт и телеметрия: 90
+
+- hud1: `GCSViews/FlightData.Designer.cs:453` — `DoubleClick`; Экран FlightData.
+- Записывать HUD: `GCSViews/FlightData.Designer.cs:487` — `Click`; Экран FlightData.
+- Остановить запись: `GCSViews/FlightData.Designer.cs:493` — `Click`; Экран FlightData.
+- Set Aspect Ratio: `GCSViews/FlightData.Designer.cs:529` — `Click`; Экран FlightData.
+- User Items: `GCSViews/FlightData.Designer.cs:535` — `Click`; Экран FlightData.
+- Russian Hud: `GCSViews/FlightData.Designer.cs:541` — `Click`; Экран FlightData.
+- Swap With Map: `GCSViews/FlightData.Designer.cs:547` — `Click`; Экран FlightData.
+- Ground Color: `GCSViews/FlightData.Designer.cs:554` — `Click`; Экран FlightData.
+- Battery Cell Voltage: `GCSViews/FlightData.Designer.cs:560` — `Click`; Экран FlightData.
+- Show icons: `GCSViews/FlightData.Designer.cs:566` — `Click`; Экран FlightData.
+- Customize: `GCSViews/FlightData.Designer.cs:584` — `Click`; Экран FlightData.
+- MultiLine: `GCSViews/FlightData.Designer.cs:590` — `Click`; Экран FlightData.
+- tabControlactions: `GCSViews/FlightData.Designer.cs:613` — `SelectedIndexChanged`; Экран FlightData.
+- quickView6: `GCSViews/FlightData.Designer.cs:645` — `DoubleClick`; Экран FlightData.
+- Set View Count: `GCSViews/FlightData.Designer.cs:659` — `Click`; Экран FlightData.
+- Undock: `GCSViews/FlightData.Designer.cs:665` — `Click`; Экран FlightData.
+- quickView5: `GCSViews/FlightData.Designer.cs:682` — `DoubleClick`; Экран FlightData.
+- quickView4: `GCSViews/FlightData.Designer.cs:695` — `DoubleClick`; Экран FlightData.
+- quickView3: `GCSViews/FlightData.Designer.cs:708` — `DoubleClick`; Экран FlightData.
+- quickView2: `GCSViews/FlightData.Designer.cs:721` — `DoubleClick`; Экран FlightData.
+- quickView1: `GCSViews/FlightData.Designer.cs:735` — `DoubleClick`; Экран FlightData.
+- Message: `GCSViews/FlightData.Designer.cs:782` — `Click`; Экран FlightData.
+- Abort Landing: `GCSViews/FlightData.Designer.cs:794` — `Click`; Экран FlightData.
+- modifyandSetLoiterRad: `GCSViews/FlightData.Designer.cs:822` — `Click`; Экран FlightData.
+- Стереть трек: `GCSViews/FlightData.Designer.cs:834` — `Click`; Экран FlightData.
+- Выполнить: `GCSViews/FlightData.Designer.cs:854` — `Click`; Экран FlightData.
+- Resume Mission: `GCSViews/FlightData.Designer.cs:865` — `Click`; Экран FlightData.
+- modifyandSetAlt: `GCSViews/FlightData.Designer.cs:893` — `Click`; Экран FlightData.
+- modifyandSetSpeed: `GCSViews/FlightData.Designer.cs:921` — `Click`; Экран FlightData.
+- CMB_setwp: `GCSViews/FlightData.Designer.cs:933` — `Click`; Экран FlightData.
+- Arm/ Disarm: `GCSViews/FlightData.Designer.cs:945` — `Click`; Экран FlightData.
+- Set Mount: `GCSViews/FlightData.Designer.cs:957` — `Click`; Экран FlightData.
+- Джойстик: `GCSViews/FlightData.Designer.cs:969` — `Click`; Экран FlightData.
+- Просмотр сенсоров: `GCSViews/FlightData.Designer.cs:981` — `Click`; Экран FlightData.
+- Уст. высоту: `GCSViews/FlightData.Designer.cs:993` — `Click`; Экран FlightData.
+- Перезап. Миссии: `GCSViews/FlightData.Designer.cs:1005` — `Click`; Экран FlightData.
+- БАЗА: `GCSViews/FlightData.Designer.cs:1025` — `Click`; Экран FlightData.
+- РУЧНОЙ: `GCSViews/FlightData.Designer.cs:1037` — `Click`; Экран FlightData.
+- Уст. WP: `GCSViews/FlightData.Designer.cs:1049` — `Click`; Экран FlightData.
+- CMB_modes: `GCSViews/FlightData.Designer.cs:1058` — `Click`; Экран FlightData.
+- АВТО: `GCSViews/FlightData.Designer.cs:1070` — `Click`; Экран FlightData.
+- Уст. Режим: `GCSViews/FlightData.Designer.cs:1082` — `Click`; Экран FlightData.
+- Loiter: `GCSViews/FlightData.Designer.cs:1115` — `Click`; Экран FlightData.
+- RTL: `GCSViews/FlightData.Designer.cs:1127` — `Click`; Экран FlightData.
+- Auto: `GCSViews/FlightData.Designer.cs:1139` — `Click`; Экран FlightData.
+- Gspeed: `GCSViews/FlightData.Designer.cs:1607` — `DoubleClick`; Экран FlightData.
+- Squawk_nud: `GCSViews/FlightData.Designer.cs:1666` — `ValueChanged`; Экран FlightData.
+- Connect to Transponder: `GCSViews/FlightData.Designer.cs:1693` — `Click`; Экран FlightData.
+- IDENT: `GCSViews/FlightData.Designer.cs:1710` — `Click`; Экран FlightData.
+- ALT: `GCSViews/FlightData.Designer.cs:1717` — `Click`; Экран FlightData.
+- STBY: `GCSViews/FlightData.Designer.cs:1724` — `Click`; Экран FlightData.
+- ON: `GCSViews/FlightData.Designer.cs:1731` — `Click`; Экран FlightData.
+- Edit Selected Script: `GCSViews/FlightData.Designer.cs:2044` — `Click`; Экран FlightData.
+- Run Script: `GCSViews/FlightData.Designer.cs:2060` — `Click`; Экран FlightData.
+- Abort Running Script: `GCSViews/FlightData.Designer.cs:2071` — `Click`; Экран FlightData.
+- Select Script: `GCSViews/FlightData.Designer.cs:2087` — `Click`; Экран FlightData.
+- 10x: `GCSViews/FlightData.Designer.cs:2241` — `Click`; Экран FlightData.
+- 5x: `GCSViews/FlightData.Designer.cs:2253` — `Click`; Экран FlightData.
+- 2x: `GCSViews/FlightData.Designer.cs:2265` — `Click`; Экран FlightData.
+- 1x: `GCSViews/FlightData.Designer.cs:2277` — `Click`; Экран FlightData.
+- 0.5: `GCSViews/FlightData.Designer.cs:2289` — `Click`; Экран FlightData.
+- 0.25: `GCSViews/FlightData.Designer.cs:2301` — `Click`; Экран FlightData.
+- 0.1: `GCSViews/FlightData.Designer.cs:2313` — `Click`; Экран FlightData.
+- Загрузить: `GCSViews/FlightData.Designer.cs:2324` — `Click`; Экран FlightData.
+- zg1: `GCSViews/FlightData.Designer.cs:2514` — `DoubleClick`; Экран FlightData.
+- Лететь сюда: `GCSViews/FlightData.Designer.cs:2539` — `Click`; Экран FlightData.
+- Fly To Here Alt: `GCSViews/FlightData.Designer.cs:2545` — `Click`; Экран FlightData.
+- Fly To Coords: `GCSViews/FlightData.Designer.cs:2551` — `Click`; Экран FlightData.
+- Add Poi: `GCSViews/FlightData.Designer.cs:2562` — `Click`; Экран FlightData.
+- Delete: `GCSViews/FlightData.Designer.cs:2568` — `Click`; Экран FlightData.
+- Save File: `GCSViews/FlightData.Designer.cs:2574` — `Click`; Экран FlightData.
+- Load File: `GCSViews/FlightData.Designer.cs:2580` — `Click`; Экран FlightData.
+- Coords: `GCSViews/FlightData.Designer.cs:2586` — `Click`; Экран FlightData.
+- Flight Planner: `GCSViews/FlightData.Designer.cs:2610` — `Click`; Экран FlightData.
+- Set EKF Origin Here: `GCSViews/FlightData.Designer.cs:2624` — `Click`; Экран FlightData.
+- Set Home Here: `GCSViews/FlightData.Designer.cs:2630` — `Click`; Экран FlightData.
+- TakeOff: `GCSViews/FlightData.Designer.cs:2636` — `Click`; Экран FlightData.
+- Jump To Tag: `GCSViews/FlightData.Designer.cs:2649` — `Click`; Экран FlightData.
+- Disable Joystick: `GCSViews/FlightData.Designer.cs:2692` — `Click`; Экран FlightData.
+- Zoomlevel: `GCSViews/FlightData.Designer.cs:2720` — `ValueChanged`; Экран FlightData.
+- gMapControl1: `GCSViews/FlightData.Designer.cs:2828` — `Click`; Экран FlightData.
+- Центровка: `GCSViews/FlightData.Designer.cs:2864` — `CheckedChanged`; Экран FlightData.
+- Тюнинг: `GCSViews/FlightData.Designer.cs:2872` — `CheckedChanged`; Экран FlightData.
+- but: `GCSViews/FlightData.cs:2912` — `Click`; Экран FlightData.
+- chk_box: `GCSViews/FlightData.cs:3288` — `CheckedChanged`; Экран FlightData.
+- chk_box: `GCSViews/FlightData.cs:4813` — `CheckedChanged`; Экран FlightData.
+- QV: `GCSViews/FlightData.cs:5207` — `DoubleClick`; Экран FlightData.
+- chk_box: `GCSViews/FlightData.cs:6058` — `CheckedChanged`; Экран FlightData.
+- Squawk_nud: `GCSViews/FlightData.cs:6448` — `ValueChanged`; Экран FlightData.
+- Squawk_nud: `GCSViews/FlightData.cs:6648` — `ValueChanged`; Экран FlightData.
+
+## Прошивка и обслуживание: 41
+
+- pictureBoxAPM: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:89` — `Click`; Настройка прошивки.
+- pictureBoxQuad: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:99` — `Click`; Настройка прошивки.
+- pictureBoxHexa: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:109` — `Click`; Настройка прошивки.
+- pictureBoxTri: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:119` — `Click`; Настройка прошивки.
+- pictureBoxY6: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:129` — `Click`; Настройка прошивки.
+- pictureBoxHeli: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:155` — `Click`; Настройка прошивки.
+- pictureBoxOcta: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:164` — `Click`; Настройка прошивки.
+- pictureBoxOctaQuad: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:173` — `Click`; Настройка прошивки.
+- pictureBoxRover: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:183` — `Click`; Настройка прошивки.
+- CMB_history: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:197` — `SelectedIndexChanged`; Настройка прошивки.
+- Pick previous firmware: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:204` — `Click`; Настройка прошивки.
+- Load custom firmware: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:211` — `Click`; Настройка прошивки.
+- Beta firmwares: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:218` — `Click`; Настройка прошивки.
+- Download firmwares: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:225` — `Click`; Настройка прошивки.
+- Force Bootloader: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:232` — `Click`; Настройка прошивки.
+- pictureAntennaTracker: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:242` — `Click`; Настройка прошивки.
+- Ardupilot is free software. Click here to read the Open Source Firmware License.: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:249` — `Click`; Настройка прошивки.
+- Copter motor setup: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:256` — `LinkClicked`; Настройка прошивки.
+- pictureBoxSub: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:265` — `Click`; Настройка прошивки.
+- imageLabel1: `GCSViews/ConfigurationView/ConfigFirmware.Designer.cs:274` — `Click`; Настройка прошивки.
+- Bootloader Update: `GCSViews/ConfigurationView/ConfigFirmwareDisabled.Designer.cs:47` — `Click`; Настройка прошивки.
+- lbl_devfw: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:80` — `Click`; Настройка прошивки.
+- lbl_Custom_firmware_label: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:92` — `Click`; Настройка прошивки.
+- lbl_px4bl: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:104` — `Click`; Настройка прошивки.
+- lbl_bootloaderupdate: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:114` — `Click`; Настройка прошивки.
+- pictureBoxSub: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:135` — `Click`; Настройка прошивки.
+- pictureAntennaTracker: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:148` — `Click`; Настройка прошивки.
+- pictureBoxRover: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:160` — `Click`; Настройка прошивки.
+- pictureBoxOctaQuad: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:171` — `Click`; Настройка прошивки.
+- pictureBoxOcta: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:182` — `Click`; Настройка прошивки.
+- pictureBoxHeli: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:195` — `Click`; Настройка прошивки.
+- pictureBoxY6: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:208` — `Click`; Настройка прошивки.
+- pictureBoxTri: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:221` — `Click`; Настройка прошивки.
+- pictureBoxHexa: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:234` — `Click`; Настройка прошивки.
+- pictureBoxQuad: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:247` — `Click`; Настройка прошивки.
+- pictureBoxPlane: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:260` — `Click`; Настройка прошивки.
+- lbl_alloptions: `GCSViews/ConfigurationView/ConfigFirmwareManifest.Designer.cs:270` — `Click`; Настройка прошивки.
+- but_bootloader: `GCSViews/ConfigurationView/ConfigSecureAP.Designer.cs:59` — `Click`; Настройка прошивки.
+- but_firmware: `GCSViews/ConfigurationView/ConfigSecureAP.Designer.cs:70` — `Click`; Настройка прошивки.
+- but_privkey: `GCSViews/ConfigurationView/ConfigSecureAP.Designer.cs:81` — `Click`; Настройка прошивки.
+- but_generatekey: `GCSViews/ConfigurationView/ConfigSecureAP.Designer.cs:128` — `Click`; Настройка прошивки.
+
+## Расширения и плагины: 95
+
+- but_errors: `Plugin/PluginUI.Designer.cs:63` — `Click`; Код плагина или примера.
+- bSave: `Plugin/PluginUI.Designer.cs:74` — `Click`; Код плагина или примера.
+- CB_auto_connect: `Plugins/OpenDroneID2/NMEA_GPS_Connection.Designer.cs:49` — `CheckedChanged`; Код плагина или примера.
+- BUT_connect: `Plugins/OpenDroneID2/NMEA_GPS_Connection.Designer.cs:87` — `Click`; Код плагина или примера.
+- LBL_gpsStatus: `Plugins/OpenDroneID2/NMEA_GPS_Connection.Designer.cs:99` — `DoubleClick`; Код плагина или примера.
+- LBL_ODID_reason: `Plugins/OpenDroneID2/OpenDroneID_Map_Status.Designer.cs:45` — `DoubleClick`; Код плагина или примера.
+- LED_ODID_Status: `Plugins/OpenDroneID2/OpenDroneID_Map_Status.Designer.cs:56` — `DoubleClick`; Код плагина или примера.
+- LBL_ODID_OK: `Plugins/OpenDroneID2/OpenDroneID_Map_Status.Designer.cs:67` — `DoubleClick`; Код плагина или примера.
+- LBL_version: `Plugins/OpenDroneID2/OpenDroneID_UI.Designer.cs:328` — `DoubleClick`; Код плагина или примера.
+- but: `Plugins/example10-canlogfile.cs:37` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:52` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:65` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:76` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:88` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:100` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:112` — `Click`; Код плагина или примера.
+- but: `Plugins/example14-mass.cs:125` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:53` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:60` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:67` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:74` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:81` — `Click`; Код плагина или примера.
+- but: `Plugins/example15-leds.cs:88` — `Click`; Код плагина или примера.
+- MenuCustom: `Plugins/example16-donate.cs:67` — `Click`; Код плагина или примера.
+- rootbut: `Plugins/example18-externalapi.cs:38` — `Click`; Код плагина или примера.
+- rootbut: `Plugins/example19-multiforward.cs:31` — `Click`; Код плагина или примера.
+- rootbut: `Plugins/example20-multiplepositions.cs:45` — `Click`; Код плагина или примера.
+- button1: `Plugins/example21-persistentsimple.cs:40` — `Click`; Код плагина или примера.
+- button2: `Plugins/example21-persistentsimple.cs:47` — `Click`; Код плагина или примера.
+- button3: `Plugins/example21-persistentsimple.cs:54` — `Click`; Код плагина или примера.
+- cbcos: `Plugins/example23-switch.cs:130` — `CheckedChanged`; Код плагина или примера.
+- cbcoshp: `Plugins/example23-switch.cs:146` — `CheckedChanged`; Код плагина или примера.
+- cbeee: `Plugins/example23-switch.cs:163` — `CheckedChanged`; Код плагина или примера.
+- cbtagged: `Plugins/example23-switch.cs:182` — `CheckedChanged`; Код плагина или примера.
+- cbvlanportmembers: `Plugins/example23-switch.cs:205` — `CheckedChanged`; Код плагина или примера.
+- btn: `Plugins/example23-switch.cs:217` — `Click`; Код плагина или примера.
+- btn2: `Plugins/example23-switch.cs:225` — `Click`; Код плагина или примера.
+- men: `plugins/Dowding/DowdingPlugin.cs:108` — `Click`; Код плагина или примера.
+- men2: `plugins/Dowding/DowdingPlugin.cs:112` — `Click`; Код плагина или примера.
+- chk_enable: `plugins/Dowding/DowdingUI.Designer.cs:93` — `CheckedChanged`; Код плагина или примера.
+- but_verify: `plugins/Dowding/DowdingUI.Designer.cs:151` — `Click`; Код плагина или примера.
+- but_token: `plugins/Dowding/DowdingUI.Designer.cs:169` — `Click`; Код плагина или примера.
+- but_start: `plugins/Dowding/DowdingUI.Designer.cs:179` — `Click`; Код плагина или примера.
+- but_setathome: `plugins/Dowding/DowdingUI.Designer.cs:252` — `Click`; Код плагина или примера.
+- BUT_connect: `plugins/Dowding/DowdingUI.Designer.cs:335` — `Click`; Код плагина или примера.
+- but_onvif: `plugins/Dowding/DowdingUI.Designer.cs:427` — `Click`; Код плагина или примера.
+- but_cotstart: `plugins/Dowding/DowdingUI.Designer.cs:476` — `Click`; Код плагина или примера.
+- num_yawonvif: `plugins/Dowding/DowdingUI.Designer.cs:493` — `ValueChanged`; Код плагина или примера.
+- but: `plugins/FaceMap/FaceMapPlugin.cs:38` — `Click`; Код плагина или примера.
+- radialOverlapOffsetBox: `plugins/FaceMap/FaceMapUI.Designer.cs:365` — `ValueChanged`; Код плагина или примера.
+- Load Sample Photo: `plugins/FaceMap/FaceMapUI.Designer.cs:601` — `Click`; Код плагина или примера.
+- NUM_focallength: `plugins/FaceMap/FaceMapUI.Designer.cs:687` — `ValueChanged`; Код плагина или примера.
+- Save: `plugins/FaceMap/FaceMapUI.Designer.cs:719` — `Click`; Код плагина или примера.
+- NUM_toepoint_runs: `plugins/FaceMap/FaceMapUI.Designer.cs:768` — `ValueChanged`; Код плагина или примера.
+- NUM_toepoint: `plugins/FaceMap/FaceMapUI.Designer.cs:795` — `ValueChanged`; Код плагина или примера.
+- NUM_UpDownFlySpeed: `plugins/FaceMap/FaceMapUI.Designer.cs:875` — `ValueChanged`; Код плагина или примера.
+- NUM_Distance: `plugins/FaceMap/FaceMapUI.Designer.cs:937` — `ValueChanged`; Код плагина или примера.
+- num_overlap: `plugins/FaceMap/FaceMapUI.Designer.cs:954` — `ValueChanged`; Код плагина или примера.
+- num_sidelap: `plugins/FaceMap/FaceMapUI.Designer.cs:971` — `ValueChanged`; Код плагина или примера.
+- NUM_spacing: `plugins/FaceMap/FaceMapUI.Designer.cs:987` — `ValueChanged`; Код плагина или примера.
+- Follow Survey Path Home: `plugins/FaceMap/FaceMapUI.Designer.cs:1036` — `CheckedChanged`; Код плагина или примера.
+- NUM_cameraPitch: `plugins/FaceMap/FaceMapUI.Designer.cs:1089` — `ValueChanged`; Код плагина или примера.
+- NUM_Benches: `plugins/FaceMap/FaceMapUI.Designer.cs:1110` — `ValueChanged`; Код плагина или примера.
+- NUM_angle: `plugins/FaceMap/FaceMapUI.Designer.cs:1131` — `ValueChanged`; Код плагина или примера.
+- CMB_camera: `plugins/FaceMap/FaceMapUI.Designer.cs:1138` — `SelectedIndexChanged`; Код плагина или примера.
+- Unlock Camera Pitch: `plugins/FaceMap/FaceMapUI.Designer.cs:1145` — `CheckedChanged`; Код плагина или примера.
+- Flip Face Mapping Direction: `plugins/FaceMap/FaceMapUI.Designer.cs:1152` — `CheckedChanged`; Код плагина или примера.
+- NUM_BermDepth: `plugins/FaceMap/FaceMapUI.Designer.cs:1174` — `ValueChanged`; Код плагина или примера.
+- NUM_toeHeight: `plugins/FaceMap/FaceMapUI.Designer.cs:1191` — `ValueChanged`; Код плагина или примера.
+- NUM_BenchHeight: `plugins/FaceMap/FaceMapUI.Designer.cs:1213` — `ValueChanged`; Код плагина или примера.
+- Flight Path: `plugins/FaceMap/FaceMapUI.Designer.cs:1241` — `CheckedChanged`; Код плагина или примера.
+- Markers: `plugins/FaceMap/FaceMapUI.Designer.cs:1250` — `CheckedChanged`; Код плагина или примера.
+- Toe Line Definition: `plugins/FaceMap/FaceMapUI.Designer.cs:1259` — `CheckedChanged`; Код плагина или примера.
+- Accept: `plugins/FaceMap/FaceMapUI.Designer.cs:1266` — `Click`; Код плагина или примера.
+- NUM_spacing: `plugins/FaceMap/FaceMapUI.cs:907` — `ValueChanged`; Код плагина или примера.
+- but: `plugins/example11-trace.cs:35` — `Click`; Код плагина или примера.
+- but: `plugins/example13-herelink2.cs:57` — `Click`; Код плагина или примера.
+- but: `plugins/example13-herelink2.cs:61` — `Click`; Код плагина или примера.
+- but: `plugins/example2-menu.cs:46` — `Click`; Код плагина или примера.
+- but: `plugins/example3-fencedist.cs:49` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:58` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:63` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:67` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:71` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:75` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:80` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:84` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:88` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:92` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:96` — `Click`; Код плагина или примера.
+- but: `plugins/example4-herelink.cs:109` — `Click`; Код плагина или примера.
+- but: `plugins/example6-mapicondesc.cs:33` — `Click`; Код плагина или примера.
+- but: `plugins/example7-canrtcm.cs:35` — `Click`; Код плагина или примера.
+- modecmb: `plugins/example8-modechange.cs:47` — `SelectedIndexChanged`; Код плагина или примера.
+- but: `plugins/example9-hudonoff.cs:74` — `Click`; Код плагина или примера.
+
+## Симуляция: 8
+
+- pictureBoxheli: `GCSViews/SITL.Designer.cs:146` — `Click`; Экран SITL.
+- pictureBoxquad: `GCSViews/SITL.Designer.cs:157` — `Click`; Экран SITL.
+- pictureBoxrover: `GCSViews/SITL.Designer.cs:168` — `Click`; Экран SITL.
+- pictureBoxplane: `GCSViews/SITL.Designer.cs:179` — `Click`; Экран SITL.
+- Rover Swarm - Multilink: `GCSViews/SITL.Designer.cs:242` — `Click`; Экран SITL.
+- Plane Swarm - Multilink: `GCSViews/SITL.Designer.cs:250` — `Click`; Экран SITL.
+- Copter Swarm - Single link: `GCSViews/SITL.Designer.cs:258` — `Click`; Экран SITL.
+- Copter Swarm - Multilink: `GCSViews/SITL.Designer.cs:266` — `Click`; Экран SITL.

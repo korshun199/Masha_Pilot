@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc">
+  <title id="title">Маша Пилот — концепция главного окна</title>
+  <desc id="desc">Макет программы с навигацией, карточкой подключения и состоянием без связи.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#1d3552" flood-opacity="0.09"/></filter>
+    <style>
+      text { font-family: DejaVu Sans, sans-serif; fill: #1d2b3c; }
+      .small { font-size: 15px; fill: #738195; }
+      .nav { font-size: 16px; fill: #566578; }
+      .body { font-size: 16px; fill: #617185; }
+      .label { font-size: 15px; font-weight: 600; }
+      .title { font-size: 32px; font-weight: 700; }
+      .cardtitle { font-size: 19px; font-weight: 700; }
+      .blue { fill: #2563d6; }
+      .white { fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1320" height="820" fill="#eef2f8"/>
+  <rect x="28" y="24" width="1264" height="772" rx="20" fill="#fff" filter="url(#shadow)"/>
+  <path d="M48 24h220v772H48a20 20 0 0 1-20-20V44a20 20 0 0 1 20-20z" fill="#f8fafc"/>
+  <line x1="268" y1="24" x2="268" y2="796" stroke="#e7edf4"/>
+  <rect x="51" y="48" width="42" height="42" rx="13" fill="#2563d6"/>
+  <path d="M62 69h20M72 59v20M65 62l14 14M79 62L65 76" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="106" y="65" font-size="17" font-weight="700">Маша Пилот</text>
+  <text x="106" y="85" class="small" font-size="13">настройка ArduPilot</text>
+  <text x="52" y="130" font-size="12" font-weight="700" fill="#a3aebc" letter-spacing="1">РАЗДЕЛЫ</text>
+  <rect x="45" y="145" width="205" height="44" rx="10" fill="#e9f1ff"/>
+  <circle cx="67" cy="167" r="5" fill="#2563d6"/><text x="84" y="173" font-size="16" font-weight="700" class="blue">Главная</text>
+  <text x="60" y="219" class="nav">Настройка</text>
+  <text x="60" y="262" class="nav">Проверка</text>
+  <text x="60" y="305" class="nav">Полёт</text>
+  <text x="60" y="348" class="nav">Карта и миссии</text>
+  <text x="60" y="391" class="nav">Оборудование</text>
+  <text x="60" y="434" class="nav">Журналы</text>
+  <text x="60" y="477" class="nav">Симуляция</text>
+  <text x="60" y="520" class="nav">Дополнительно</text>
+  <line x1="51" y1="712" x2="244" y2="712" stroke="#e4eaf2"/>
+  <text x="60" y="747" class="small">Настройки     Помощь</text>
+  <text x="306" y="69" font-size="14" font-weight="700" fill="#67788e">ГЛАВНАЯ</text>
+  <rect x="798" y="42" width="308" height="44" rx="11" fill="#f4f6f9" stroke="#e9eef4"/>
+  <circle cx="821" cy="62" r="6" fill="none" stroke="#9aa8b8" stroke-width="2"/><line x1="826" y1="67" x2="831" y2="72" stroke="#9aa8b8" stroke-width="2"/>
+  <text x="842" y="68" font-size="14" fill="#93a0af">Найти функцию или параметр</text>
+  <rect x="1120" y="42" width="144" height="44" rx="11" fill="#fff" stroke="#e2e8f0"/>
+  <circle cx="1142" cy="64" r="5" fill="#a9b5c3"/><text x="1155" y="69" font-size="14" fill="#67788e">Нет связи</text>
+  <line x1="268" y1="108" x2="1292" y2="108" stroke="#edf1f6"/>
+  <text x="308" y="172" class="title">Всё начинается с подключения</text>
+  <text x="308" y="204" class="body">Подключите контроллер, чтобы увидеть его состояние и настройки.</text>
+  <rect x="308" y="239" width="622" height="205" rx="16" fill="#f4f8ff" stroke="#dce9ff"/>
+  <circle cx="351" cy="282" r="22" fill="#e3edff"/>
+  <path d="M343 278v7a8 8 0 0 0 16 0v-7M348 272v7M354 272v7M351 293v7" fill="none" stroke="#2563d6" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="390" y="279" class="cardtitle">Подключить контроллер</text>
+  <text x="390" y="307" class="body">Выберите USB-порт или другой способ связи.</text>
+  <text x="390" y="333" class="body">Мы покажем каждый шаг подключения.</text>
+  <rect x="390" y="359" width="194" height="48" rx="11" fill="#2563d6"/>
+  <text x="416" y="389" font-size="15" font-weight="700" class="white">Выбрать способ  →</text>
+  <rect x="950" y="239" width="314" height="205" rx="16" fill="#fff" stroke="#e5ebf3"/>
+  <text x="974" y="277" class="cardtitle">Состояние</text>
+  <circle cx="983" cy="314" r="5" fill="#a9b5c3"/><text x="999" y="319" class="body">Аппарат не определён</text>
+  <circle cx="983" cy="351" r="5" fill="#a9b5c3"/><text x="999" y="356" class="body">Данные недоступны</text>
+  <circle cx="983" cy="388" r="5" fill="#a9b5c3"/><text x="999" y="393" class="body">Режим неизвестен</text>
+  <text x="308" y="499" font-size="20" font-weight="700">Или начните без контроллера</text>
+  <rect x="308" y="521" width="306" height="121" rx="14" fill="#fff" stroke="#e5ebf3"/>
+  <rect x="327" y="541" width="37" height="37" rx="10" fill="#edf4ff"/><path d="M338 549h15v19h-15zM341 554h9M341 558h9M341 562h7" fill="none" stroke="#3970c5" stroke-width="1.7"/>
+  <text x="377" y="558" class="label">Открыть журнал</text><text x="377" y="582" class="small">Просмотр записей полёта</text>
+  <text x="377" y="616" font-size="14" font-weight="700" class="blue">Выбрать файл  →</text>
+  <rect x="626" y="521" width="304" height="121" rx="14" fill="#fff" stroke="#e5ebf3"/>
+  <rect x="645" y="541" width="37" height="37" rx="10" fill="#eaf8f4"/><path d="M657 551l13 8-13 8z" fill="none" stroke="#199577" stroke-width="2"/>
+  <text x="695" y="558" class="label">Открыть симуляцию</text><text x="695" y="582" class="small">Потренироваться на модели</text>
+  <text x="695" y="616" font-size="14" font-weight="700" class="blue">Посмотреть  →</text>
+  <rect x="950" y="521" width="314" height="121" rx="14" fill="#fff" stroke="#e5ebf3"/>
+  <rect x="969" y="541" width="37" height="37" rx="10" fill="#fff4e8"/><path d="M979 553h17M979 559h17M979 565h12" stroke="#d68b2a" stroke-width="2" stroke-linecap="round"/>
+  <text x="1019" y="558" class="label">Все инструменты</text><text x="1019" y="582" class="small">Параметры и служебные</text>
+  <text x="1019" y="616" font-size="14" font-weight="700" class="blue">Открыть каталог  →</text>
+  <line x1="307" y1="700" x2="1263" y2="700" stroke="#edf1f6"/>
+  <text x="308" y="736" class="small">●  Нет связи</text>
+  <text x="473" y="736" class="small">Аппарат: неизвестен</text>
+  <text x="740" y="736" class="small">Состояние: нет данных</text>
+  <text x="1108" y="736" font-size="13" fill="#a0adbb">МАКЕТ • без функций</text>
+</svg>

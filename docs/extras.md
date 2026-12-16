@@ -1,0 +1,482 @@
+# Кандидаты: сочетания клавиш, динамические меню и плагины
+
+Исходный коммит: `a2654e2c2e207b174135269d37fbb3e2750f3cda`. Проверено C# файлов: 3502.
+
+Механический поиск по строкам: встречаются служебный код, примеры, ветви под условиями и неактивные фрагменты. Многострочные выражения, другие способы добавления меню и внешние плагины могут быть пропущены. Каждая запись требует ручной проверки. Код не исполнялся.
+
+## Горячие клавиши: 125
+
+- `Controls/DroneCANParams.cs:154` — `if (keyData == (Keys.Control | Keys.S))`
+- `ExtLibs/Controls/ClickBindingButton.cs:118` — `if (e.KeyCode == Keys.Escape)`
+- `ExtLibs/Controls/KeyBindingButton.cs:131` — `if (e.KeyCode == Keys.Escape)`
+- `ExtLibs/Controls/KeyBindingButton.cs:141` — `if (e.KeyCode == Keys.ShiftKey || e.KeyCode == Keys.ControlKey || e.KeyCode == Keys.Menu)`
+- `ExtLibs/Controls/KeyBindingButton.cs:149` — `if (e.KeyCode == Keys.Enter)`
+- `ExtLibs/Controls/Sphere.cs:85` — `if (keyData == System.Windows.Forms.Keys.Left)`
+- `ExtLibs/Controls/Sphere.cs:91` — `if (keyData == System.Windows.Forms.Keys.Right)`
+- `ExtLibs/Controls/Sphere.cs:97` — `if (keyData == System.Windows.Forms.Keys.Up)`
+- `ExtLibs/Controls/Sphere.cs:103` — `if (keyData == System.Windows.Forms.Keys.Down)`
+- `ExtLibs/GMap.NET.WindowsForms/GMap.NET.WindowsForms/TilePrefetcher.cs:343` — `if (e.KeyCode == Keys.Escape)`
+- `ExtLibs/ImageVisualizer/src/ImageVisualizer14/ImageForm.cs:70` — `if (ModifierKeys == Keys.None && keyData == Keys.Escape)`
+- `ExtLibs/MissionPlanner.Gridv2/GridUIv2.cs:227` — `if (keyData == (Keys.Control | Keys.O))`
+- `ExtLibs/MissionPlanner.Gridv2/GridUIv2.cs:233` — `if (keyData == (Keys.Control | Keys.S))`
+- `ExtLibs/OSDConfigurator/GUI/OptionControls/BitwiseSettingControl.cs:26` — `tbValue.KeyDown += (s, e) => { if (e.KeyCode == Keys.Enter) TbValueValidating(null, null); };`
+- `ExtLibs/ObjectListView/ObjectListView.cs:9301` — `if (keyData == Keys.F2) {`
+- `ExtLibs/ObjectListView/ObjectListView.cs:9307` — `if (this.CopySelectionOnControlC && keyData == (Keys.C | Keys.Control)) {`
+- `ExtLibs/ObjectListView/ObjectListView.cs:9313` — `if (this.SelectAllOnControlA && keyData == (Keys.A | Keys.Control)) {`
+- `ExtLibs/ObjectListView/TreeListView.cs:1222` — `case Keys.Left:`
+- `ExtLibs/ObjectListView/TreeListView.cs:1234` — `case Keys.Right:`
+- `ExtLibs/Xamarin.Forms.Platform.WinForms/Renderers/ImageButtonRenderer.cs:103` — `_keydown = e.KeyCode == WForms.Keys.Space;`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.Events.cs:559` — `if ( e.KeyCode == Keys.Escape )`
+- `GCSViews/ConfigurationView/ConfigADSB.cs:161` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigAntennaTracker.cs:99` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigArducopter.cs:213` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigArduplane.cs:130` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigArdurover.cs:118` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring.cs:615` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring.cs:621` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring.cs:627` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring2.cs:218` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring2.cs:224` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigBatteryMonitoring2.cs:230` — `if (e.KeyData == Keys.Enter)`
+- `GCSViews/ConfigurationView/ConfigFirmware.cs:115` — `if (keyData == (Keys.Control | Keys.Q))`
+- `GCSViews/ConfigurationView/ConfigFirmware.cs:124` — `else if (keyData == (Keys.Control | Keys.P))`
+- `GCSViews/ConfigurationView/ConfigFirmwareManifest.cs:403` — `if (keyData == (Keys.Control | Keys.Q))`
+- `GCSViews/ConfigurationView/ConfigFlightModes.cs:241` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigFriendlyParams.cs:161` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigREPL.cs:115` — `case Keys.Up:`
+- `GCSViews/ConfigurationView/ConfigREPL.cs:125` — `case Keys.Down:`
+- `GCSViews/ConfigurationView/ConfigREPL.cs:135` — `case Keys.Left:`
+- `GCSViews/ConfigurationView/ConfigREPL.cs:136` — `case Keys.Back:`
+- `GCSViews/ConfigurationView/ConfigRawParams.cs:118` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/ConfigurationView/ConfigTerminal.cs:173` — `case Keys.Up:`
+- `GCSViews/ConfigurationView/ConfigTerminal.cs:182` — `case Keys.Down:`
+- `GCSViews/ConfigurationView/ConfigTerminal.cs:191` — `case Keys.Left:`
+- `GCSViews/ConfigurationView/ConfigTerminal.cs:192` — `case Keys.Back:`
+- `GCSViews/FlightData.cs:877` — `if (keyData == (Keys.Control | Keys.D1))`
+- `GCSViews/FlightData.cs:882` — `else if (keyData == (Keys.Control | Keys.D2))`
+- `GCSViews/FlightData.cs:887` — `else if (keyData == (Keys.Control | Keys.D3))`
+- `GCSViews/FlightData.cs:892` — `else if (keyData == (Keys.Control | Keys.D4))`
+- `GCSViews/FlightData.cs:897` — `else if (keyData == (Keys.Control | Keys.D5))`
+- `GCSViews/FlightData.cs:902` — `else if (keyData == (Keys.Control | Keys.D6))`
+- `GCSViews/FlightData.cs:907` — `else if (keyData == (Keys.Control | Keys.D7))`
+- `GCSViews/FlightData.cs:912` — `else if (keyData == (Keys.Control | Keys.D8))`
+- `GCSViews/FlightData.cs:917` — `else if (keyData == (Keys.Control | Keys.D9))`
+- `GCSViews/FlightData.cs:922` — `else if (keyData == (Keys.Control | Keys.D0))`
+- `GCSViews/FlightData.cs:928` — `if (keyData == (Keys.Space))`
+- `GCSViews/FlightData.cs:936` — `else if (keyData == (Keys.Subtract))`
+- `GCSViews/FlightData.cs:945` — `else if (keyData == (Keys.Add))`
+- `GCSViews/FlightPlanner.cs:362` — `if (keyData == (Keys.Control | Keys.Z))`
+- `GCSViews/FlightPlanner.cs:376` — `if (keyData == (Keys.Control | Keys.O))`
+- `GCSViews/FlightPlanner.cs:383` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/FlightPlanner.cs:389` — `if (keyData == (Keys.Control | Keys.N))`
+- `GCSViews/FlightPlanner.cs:395` — `if (keyData == (Keys.Control | Keys.M))`
+- `GCSViews/FlightPlanner.cs:413` — `if (keyData == (Keys.Control | Keys.F | Keys.Shift))`
+- `GCSViews/FlightPlanner.cs:417` — `if (keyData == (Keys.Control | Keys.W | Keys.Shift))`
+- `GCSViews/FlightPlanner.cs:421` — `if (keyData == (Keys.Control | Keys.R | Keys.Shift))`
+- `GCSViews/FlightPlanner.cs:5296` — `if (e.KeyCode == Keys.Escape)`
+- `GCSViews/SITL.cs:814` — `if (keyData == (Keys.Control | Keys.S))`
+- `GCSViews/SITL.cs:820` — `if (keyData == (Keys.Control | Keys.D))`
+- `Grid/GridUI.cs:1898` — `if (keyData == (Keys.Control | Keys.O))`
+- `Grid/GridUI.cs:1904` — `if (keyData == (Keys.Control | Keys.S))`
+- `Log/LogBrowse.cs:186` — `if (keyData == (Keys.Control | Keys.G))`
+- `MainV2.cs:4090` — `if (keyData == Keys.F12)`
+- `MainV2.cs:4096` — `if (keyData == Keys.F2)`
+- `MainV2.cs:4102` — `if (keyData == Keys.F3)`
+- `MainV2.cs:4108` — `if (keyData == Keys.F4)`
+- `MainV2.cs:4114` — `if (keyData == Keys.F5)`
+- `MainV2.cs:4121` — `if (keyData == (Keys.Control | Keys.F)) // temp`
+- `MainV2.cs:4134` — `if (keyData == (Keys.Control | Keys.P))`
+- `MainV2.cs:4140` — `if (keyData == (Keys.Control | Keys.G)) // nmea out`
+- `MainV2.cs:4148` — `if (keyData == (Keys.Control | Keys.X))`
+- `MainV2.cs:4154` — `if (keyData == (Keys.Control | Keys.L)) // limits`
+- `MainV2.cs:4163` — `if (keyData == (Keys.Control | Keys.W)) // test ac config`
+- `MainV2.cs:4170` — `if (keyData == (Keys.Control | Keys.Z))`
+- `MainV2.cs:4177` — `if (keyData == (Keys.Control | Keys.T)) // for override connect`
+- `MainV2.cs:4191` — `if (keyData == (Keys.Control | Keys.Y)) // for ryan beall and ollyw42`
+- `MainV2.cs:4211` — `if (keyData == (Keys.Control | Keys.J))`
+- `SikRadio/Terminal.cs:246` — `if (e.KeyData == Keys.Up || e.KeyData == Keys.Down || e.KeyData == Keys.Left || e.KeyData == Keys.Right)`
+- `Swarm/Sequence/LayoutEditor.cs:385` — `if (e.KeyCode == Keys.Delete)`
+- `Utilities/SSHTerminal.cs:88` — `case Keys.Up:`
+- `Utilities/SSHTerminal.cs:103` — `case Keys.Down:`
+- `Utilities/SSHTerminal.cs:118` — `case Keys.Right:`
+- `Utilities/SSHTerminal.cs:126` — `case Keys.Left:`
+- `Utilities/SSHTerminal.cs:134` — `case Keys.Back:`
+- `Utilities/SSHTerminal.cs:138` — `case Keys.F1:`
+- `Utilities/SSHTerminal.cs:141` — `case Keys.F2:`
+- `Utilities/SSHTerminal.cs:144` — `case Keys.F3:`
+- `Utilities/SSHTerminal.cs:147` — `case Keys.F4:`
+- `Utilities/SSHTerminal.cs:150` — `case Keys.F5:`
+- `Utilities/SSHTerminal.cs:153` — `case Keys.F6:`
+- `Utilities/SSHTerminal.cs:156` — `case Keys.F7:`
+- `Utilities/SSHTerminal.cs:159` — `case Keys.F8:`
+- `Utilities/SSHTerminal.cs:162` — `case Keys.F9:`
+- `Utilities/SSHTerminal.cs:165` — `case Keys.F10:`
+- `Utilities/SSHTerminal.cs:168` — `case Keys.F11:`
+- `Utilities/SSHTerminal.cs:171` — `case Keys.F12:`
+- `Utilities/SSHTerminal.cs:174` — `case Keys.PageUp:`
+- `Utilities/SSHTerminal.cs:177` — `case Keys.PageDown:`
+- `Utilities/SSHTerminal.cs:180` — `case Keys.Home:`
+- `Utilities/SSHTerminal.cs:188` — `case Keys.End:`
+- `Utilities/SSHTerminal.cs:196` — `case Keys.Insert:`
+- `Utilities/SSHTerminal.cs:199` — `case Keys.Delete:`
+- `plugins/FaceMap/FaceMapUI.cs:1664` — `if (keyData == (Keys.Control | Keys.O))`
+- `plugins/FaceMap/FaceMapUI.cs:1670` — `if (keyData == (Keys.Control | Keys.S))`
+- `plugins/InitialParamsCalculator.cs:99` — `if (keyData == (Keys.Alt | Keys.A))`
+- `plugins/Shortcuts/Plugin.cs:41` — `if (keyData == (Keys.Alt | Keys.A))`
+- `plugins/Shortcuts/Plugin.cs:46` — `if (keyData == (Keys.Alt | Keys.G))`
+- `plugins/Shortcuts/Plugin.cs:51` — `if (keyData == (Keys.Alt | Keys.U))`
+- `plugins/Shortcuts/Plugin.cs:56` — `if (keyData == (Keys.Alt | Keys.S))`
+- `plugins/Shortcuts/Plugin.cs:61` — `if (keyData == (Keys.Alt | Keys.H))`
+- `plugins/Shortcuts/Plugin.cs:67` — `if (keyData == (Keys.Alt | Keys.T))`
+- `plugins/Shortcuts/Plugin.cs:72` — `if (keyData == (Keys.Alt | Keys.L))`
+- `plugins/Shortcuts/Plugin.cs:78` — `if (keyData == (Keys.Alt | Keys.D0))`
+- `plugins/Shortcuts/Plugin.cs:85` — `if (keyData == (Keys.Alt | Keys.F1))`
+
+## Динамические меню и страницы: 281
+
+- `Controls/AuxOptions.Designer.cs:35` — `this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:41` — `this.downloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:42` — `this.uploadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:43` — `this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:44` — `this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:45` — `this.newFolderToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/DroneCANFileUI.Designer.cs:46` — `this.getCRC32ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:21` — `this.videoStreamToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:23` — `this.retractToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:24` — `this.neutralToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:25` — `this.pointDownToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:26` — `this.pointHomeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:27` — `this.yawLockToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:29` — `this.takePictureToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:30` — `this.startRecordingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:31` — `this.stopRecordingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:33` — `this.settingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/GimbalVideoControl.Designer.cs:34` — `this.customSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:42` — `this.downloadBurstToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:43` — `this.downloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:44` — `this.uploadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:45` — `this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:46` — `this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:47` — `this.newFolderToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/MavFTPUI.Designer.cs:48` — `this.getCRC32ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/RelayOptions.Designer.cs:35` — `this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Controls/ServoOptions.Designer.cs:35` — `this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `ExtLibs/MissionPlanner.Gridv2/GridPluginv2.cs:44` — `but = new ToolStripMenuItem(temp);`
+- `ExtLibs/MissionPlanner.Gridv2/GridPluginv2.cs:55` — `((ToolStripMenuItem)item).DropDownItems.Add(but);`
+- `ExtLibs/MissionPlanner.Stats/StatsPlugin.cs:67` — `System.Windows.Forms.ToolStripMenuItem men = new System.Windows.Forms.ToolStripMenuItem() { Text = "Stats" };`
+- `ExtLibs/ObjectListView/Filtering/FilterMenuBuilder.cs:228` — `ToolStripMenuItem clearAll = new ToolStripMenuItem(CLEAR_ALL_FILTERS_LABEL, ClearFilteringImage, delegate(object sender, EventArgs args) {`
+- `ExtLibs/ObjectListView/Filtering/FilterMenuBuilder.cs:231` — `ToolStripMenuItem apply = new ToolStripMenuItem(APPLY_LABEL, FilteringImage, delegate(object sender, EventArgs args) {`
+- `ExtLibs/ObjectListView/Filtering/FilterMenuBuilder.cs:234` — `ToolStripMenuItem subMenu = new ToolStripMenuItem(FILTERING_LABEL, null, new ToolStripItem[] {`
+- `ExtLibs/ObjectListView/ObjectListView.cs:7064` — `ToolStripMenuItem menu = new ToolStripMenuItem(this.MenuLabelColumns);`
+- `ExtLibs/ObjectListView/ObjectListView.cs:7092` — `ToolStripMenuItem mi = new ToolStripMenuItem(col.Text);`
+- `ExtLibs/SimpleGrid/SimpleGridPlugin.cs:40` — `but = new ToolStripMenuItem("SimpleGrid");`
+- `ExtLibs/SimpleGrid/SimpleGridPlugin.cs:51` — `((ToolStripMenuItem)item).DropDownItems.Add(but);`
+- `ExtLibs/TrackerHome/TrackerHomeGPS.cs:31` — `ToolStripMenuItem trkrHome = new ToolStripMenuItem(Strings.TrackerHome)`
+- `ExtLibs/TrackerHome/TrackerHomeGPS.cs:35` — `ToolStripMenuItem obtainFrmMod = new ToolStripMenuItem(Strings.ObtainFromModule);`
+- `ExtLibs/TrackerHome/TrackerHomeGPS.cs:37` — `ToolStripMenuItem setAtLoc = new ToolStripMenuItem(Strings.SetHere);`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:122` — `ToolStripMenuItem item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:129` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:136` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:143` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:150` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:158` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:189` — `item = new ToolStripMenuItem();`
+- `ExtLibs/ZedGraph/ZedGraph/ZedGraphControl.ContextMenu.cs:199` — `item = new ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:37` — `this.menu_parameters = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:38` — `this.menu_restart = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:39` — `this.menu_update = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:40` — `this.menu_updatebeta = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:41` — `this.menu_passthrough = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/ConfigurationView/ConfigDroneCAN.Designer.cs:42` — `this.menu_passthrough4 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:17` — `this.videoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:18` — `this.recordHudToAVIToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:19` — `this.stopRecordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:20` — `this.setMJPEGSourceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:21` — `this.startCameraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:22` — `this.setGStreamerSourceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:23` — `this.hereLinkVideoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:24` — `this.gStreamerStopToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:25` — `this.setAspectRatioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:26` — `this.userItemsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:27` — `this.russianHudToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:28` — `this.swapWithMapToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:29` — `this.groundColorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:30` — `this.setBatteryCellCountToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:31` — `this.showIconsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:34` — `this.customizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:35` — `this.multiLineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:41` — `this.setViewCountToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:42` — `this.undockToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:197` — `this.goHereToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:198` — `this.flyToHereAltToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:199` — `this.flyToCoordsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:200` — `this.addPoiToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:201` — `this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:202` — `this.saveFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:203` — `this.loadFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:204` — `this.poiatcoordsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:205` — `this.pointCameraHereToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:206` — `this.PointCameraCoordsToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:207` — `this.triggerCameraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:208` — `this.flightPlannerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:209` — `this.setHomeHereToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:210` — `this.setEKFHomeHereToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:211` — `this.setHomeHereToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:212` — `this.takeOffToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:213` — `this.onOffCameraOverlapToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:214` — `this.jumpToTagToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:215` — `this.gimbalVideoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:216` — `this.gimbalVideoFullSizedToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:217` — `this.gimbalVideoMiniToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.Designer.cs:218` — `this.gimbalVideoPopOutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightData.cs:6724` — `ToolStripMenuItem gimbalVideoShowMiniMap = new ToolStripMenuItem("Mini map");`
+- `GCSViews/FlightData.cs:6725` — `ToolStripMenuItem gimbalVideoSwapPosition = new ToolStripMenuItem("Swap with map");`
+- `GCSViews/FlightData.cs:6726` — `ToolStripMenuItem gimbalVideoClose = new ToolStripMenuItem("Close");`
+- `GCSViews/FlightPlanner.Designer.cs:137` — `this.deleteWPToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:138` — `this.insertWpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:139` — `this.currentPositionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:140` — `this.insertSplineWPToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:141` — `this.loiterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:142` — `this.loiterForeverToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:143` — `this.loitertimeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:144` — `this.loitercirclesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:145` — `this.jumpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:146` — `this.jumpstartToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:147` — `this.jumpwPToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:148` — `this.rTLToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:149` — `this.landToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:150` — `this.takeoffToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:151` — `this.setROIToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:152` — `this.fenceHomeCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:153` — `this.clearMissionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:155` — `this.polygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:156` — `this.addPolygonPointToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:157` — `this.clearPolygonToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:158` — `this.savePolygonToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:159` — `this.loadPolygonToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:160` — `this.fromSHPToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:161` — `this.fromCurrentWaypointsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:162` — `this.offsetPolygonToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:163` — `this.areaToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:164` — `this.geoFenceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:165` — `this.GeoFenceuploadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:166` — `this.GeoFencedownloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:167` — `this.setReturnLocationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:168` — `this.loadFromFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:169` — `this.saveToFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:170` — `this.clearToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:171` — `this.rallyPointsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:172` — `this.setRallyPointToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:173` — `this.getRallyPointsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:174` — `this.saveRallyPointsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:175` — `this.clearRallyPointsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:176` — `this.saveToFileToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:177` — `this.loadFromFileToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:178` — `this.autoWPToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:179` — `this.createWpCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:180` — `this.createSplineCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:181` — `this.areaToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:182` — `this.textToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:183` — `this.createCircleSurveyToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:184` — `this.surveyGridToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:185` — `this.mapToolToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:186` — `this.ContextMeasure = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:187` — `this.rotateMapToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:188` — `this.zoomToToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:189` — `this.prefetchToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:190` — `this.prefetchWPPathToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:191` — `this.kMLOverlayToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:192` — `this.elevationGraphToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:193` — `this.reverseWPsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:194` — `this.fileLoadSaveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:195` — `this.loadWPFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:196` — `this.loadAndAppendToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:197` — `this.saveWPFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:198` — `this.loadKMLFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:199` — `this.loadSHPFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:200` — `this.pOIToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:201` — `this.poiaddToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:202` — `this.poideleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:203` — `this.poieditToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:204` — `this.trackerHomeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:205` — `this.modifyAltToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:206` — `this.enterUTMCoordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:207` — `this.switchDockingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:208` — `this.setHomeHereToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:209` — `this.addPolygonPointToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:210` — `this.clearPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:211` — `this.savePolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:212` — `this.loadPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:213` — `this.fromSHPToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:214` — `this.areaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:215` — `this.fenceInclusionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:216` — `this.fenceExclusionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:221` — `this.convertWPToPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:222` — `this.offsetPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:223` — `this.drawAPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:224` — `this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:225` — `this.testToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:227` — `this.zoomToVehicleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:228` — `this.zoomToMissionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:229` — `this.zoomToHomeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/FlightPlanner.Designer.cs:230` — `this.gDALOpacityToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `GCSViews/InitialSetup.cs:53` — `public static void AddPluginViewPage(Type page, string headerText, pageOptions options = pageOptions.none)`
+- `GCSViews/SoftwareConfig.cs:51` — `public static void AddPluginViewPage(Type page, string headerText, pageOptions options = pageOptions.none)`
+- `Log/LogBrowse.cs:327` — `menuStrip.Items.Add(new ToolStripMenuItem("Properties MasterPane", null, (c, e) =>`
+- `Log/LogBrowse.cs:337` — `menuStrip.Items.Add(new ToolStripMenuItem("Properties YAxis", null, (c, e) =>`
+- `Log/LogBrowse.cs:347` — `menuStrip.Items.Add(new ToolStripMenuItem("Properties YAxis2", null, (c, e) =>`
+- `Log/LogBrowse.designer.cs:37` — `this.exportVisibleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Log/LogBrowse.designer.cs:38` — `this.exportFilesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `MainV2.Designer.cs:41` — `this.autoHideToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `MainV2.Designer.cs:42` — `this.fullScreenToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `MainV2.Designer.cs:43` — `this.readonlyToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `MainV2.Designer.cs:44` — `this.connectionOptionsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `MainV2.Designer.cs:45` — `this.connectionListToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Plugins/AnonymizeBinlogPlugin.cs:30` — `Host.FDMenuMap.Items.Add(new ToolStripMenuItem("Anonymize Bin Log...", null, OnAnonymizeBinlog));`
+- `Plugins/TerrainMakerPlugin/TerrainMakerPlugin.cs:63` — `Host.FPMenuMap.Items.Add(new ToolStripMenuItem("Make Terrain DAT", null, MakeTerrainDAT));`
+- `Plugins/example10-canlogfile.cs:36` — `var but = new ToolStripMenuItem("CAN Log Extract");`
+- `Plugins/example14-mass.cs:46` — `var rootbut = new ToolStripMenuItem("Mass");`
+- `Plugins/example14-mass.cs:51` — `var but = new ToolStripMenuItem("Arm");`
+- `Plugins/example14-mass.cs:62` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:64` — `but = new ToolStripMenuItem("Arm(Force)");`
+- `Plugins/example14-mass.cs:73` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:75` — `but = new ToolStripMenuItem("GUIDED");`
+- `Plugins/example14-mass.cs:85` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:87` — `but = new ToolStripMenuItem("AUTO");`
+- `Plugins/example14-mass.cs:97` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:99` — `but = new ToolStripMenuItem("TAKEOFF");`
+- `Plugins/example14-mass.cs:109` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:111` — `but = new ToolStripMenuItem("TakeOff (2m)");`
+- `Plugins/example14-mass.cs:122` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example14-mass.cs:124` — `but = new ToolStripMenuItem("Fly To");`
+- `Plugins/example14-mass.cs:139` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:47` — `var rootbut = new ToolStripMenuItem("LED");`
+- `Plugins/example15-leds.cs:52` — `var but = new ToolStripMenuItem("Red");`
+- `Plugins/example15-leds.cs:57` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:59` — `but = new ToolStripMenuItem("Green");`
+- `Plugins/example15-leds.cs:64` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:66` — `but = new ToolStripMenuItem("Blue");`
+- `Plugins/example15-leds.cs:71` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:73` — `but = new ToolStripMenuItem("White");`
+- `Plugins/example15-leds.cs:78` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:80` — `but = new ToolStripMenuItem("Black");`
+- `Plugins/example15-leds.cs:85` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example15-leds.cs:87` — `but = new ToolStripMenuItem("Rainbow");`
+- `Plugins/example15-leds.cs:96` — `rootbut.DropDownItems.Add(but);`
+- `Plugins/example18-externalapi.cs:37` — `var rootbut = new ToolStripMenuItem("Share to API");`
+- `Plugins/example19-multiforward.cs:30` — `var rootbut = new ToolStripMenuItem("Forward between links");`
+- `Plugins/example20-multiplepositions.cs:44` — `var rootbut = new ToolStripMenuItem("Setup other positions");`
+- `Plugins/example22-payloadconfig.cs:69` — `SoftwareConfig.AddPluginViewPage(typeof(ConfigPayload), "Payload Selection", SoftwareConfig.pageOptions.isConnected | SoftwareConfig.pageOptions.gotAllParams);`
+- `Plugins/example23-switch.cs:459` — `SoftwareConfig.AddPluginViewPage(typeof(ConfigSwitch), Name, SoftwareConfig.pageOptions.isConnected);`
+- `SikRadio/Config.Designer.cs:41` — `this.settingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `SikRadio/Config.Designer.cs:42` — `this.terminalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `SikRadio/Config.Designer.cs:43` — `this.rssiToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `SikRadio/Config.Designer.cs:45` — `this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `SikRadio/Config.Designer.cs:46` — `this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `SikRadio/Config.Designer.cs:47` — `this.projectPageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `Swarm/Grid.Designer.cs:33` — `this.changeAltToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();`
+- `plugins/Dowding/DowdingPlugin.cs:107` — `System.Windows.Forms.ToolStripMenuItem men = new System.Windows.Forms.ToolStripMenuItem() { Text = "Dowding" };`
+- `plugins/Dowding/DowdingPlugin.cs:111` — `System.Windows.Forms.ToolStripMenuItem men2 = new System.Windows.Forms.ToolStripMenuItem() { Text = "Dowding Point At" };`
+- `plugins/FaceMap/FaceMapPlugin.cs:37` — `but = new ToolStripMenuItem(Name);`
+- `plugins/FaceMap/FaceMapPlugin.cs:48` — `((ToolStripMenuItem)item).DropDownItems.Add(but);`
+- `plugins/example11-trace.cs:34` — `var but = new ToolStripMenuItem("tracemp");`
+- `plugins/example13-herelink2.cs:51` — `var rootbut = new ToolStripMenuItem("Herelink info");`
+- `plugins/example13-herelink2.cs:56` — `var but = new ToolStripMenuItem("HL Get Info");`
+- `plugins/example13-herelink2.cs:58` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example13-herelink2.cs:60` — `but = new ToolStripMenuItem("HL connect");`
+- `plugins/example13-herelink2.cs:62` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example2-menu.cs:45` — `but = new ToolStripMenuItem("Fix mission top/bottom");`
+- `plugins/example3-fencedist.cs:48` — `but = new ToolStripMenuItem("Draw Fence Dist");`
+- `plugins/example4-herelink.cs:52` — `var rootbut = new ToolStripMenuItem("Herelink Video");`
+- `plugins/example4-herelink.cs:57` — `var but = new ToolStripMenuItem("Connect v1");`
+- `plugins/example4-herelink.cs:59` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:62` — `but = new ToolStripMenuItem("Set Video stream 1 v1");`
+- `plugins/example4-herelink.cs:64` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:66` — `but = new ToolStripMenuItem("Set Video stream 2 v1");`
+- `plugins/example4-herelink.cs:68` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:70` — `but = new ToolStripMenuItem("Connect stream 1 v2");`
+- `plugins/example4-herelink.cs:72` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:74` — `but = new ToolStripMenuItem("Connect stream 2 v2");`
+- `plugins/example4-herelink.cs:76` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:79` — `but = new ToolStripMenuItem("Connect air 1 v2");`
+- `plugins/example4-herelink.cs:81` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:83` — `but = new ToolStripMenuItem("Connect air 2 v2");`
+- `plugins/example4-herelink.cs:85` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:87` — `but = new ToolStripMenuItem("Reset Baud");`
+- `plugins/example4-herelink.cs:89` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:91` — `but = new ToolStripMenuItem("Dump Info");`
+- `plugins/example4-herelink.cs:93` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:95` — `but = new ToolStripMenuItem("Capture Start");`
+- `plugins/example4-herelink.cs:106` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example4-herelink.cs:108` — `but = new ToolStripMenuItem("Capture Stop");`
+- `plugins/example4-herelink.cs:119` — `rootbut.DropDownItems.Add(but);`
+- `plugins/example6-mapicondesc.cs:32` — `var but = new ToolStripMenuItem("Change icon Description");`
+- `plugins/example7-canrtcm.cs:34` — `var but = new ToolStripMenuItem("CAN RTCM Extract");`
+- `plugins/example9-hudonoff.cs:46` — `var rootbut = new ToolStripMenuItem("HUD Items");`
+- `plugins/example9-hudonoff.cs:71` — `var but = new ToolStripMenuItem(item.Value);`
+- `plugins/example9-hudonoff.cs:87` — `rootbut.DropDownItems.Add(but);`
+
+## C# файлы каталогов плагинов: 60
+
+Файлы с `example` в имени — примеры; наличие остальных файлов не доказывает, что они собраны, загружены или совместимы.
+
+- `Plugin/Plugin.cs`
+- `Plugin/PluginLoader.cs`
+- `Plugin/PluginUI.Designer.cs`
+- `Plugin/PluginUI.cs`
+- `Plugins/AnonymizeBinlogPlugin.cs`
+- `Plugins/OpenDroneID2/NMEA_GPS_Connection.Designer.cs`
+- `Plugins/OpenDroneID2/NMEA_GPS_Connection.cs`
+- `Plugins/OpenDroneID2/NMEA_Viewer.Designer.cs`
+- `Plugins/OpenDroneID2/NMEA_Viewer.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_Backend.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_Map_Status.Designer.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_Map_Status.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_Plugin.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_UI.Designer.cs`
+- `Plugins/OpenDroneID2/OpenDroneID_UI.cs`
+- `Plugins/TerrainMakerPlugin/Location.cs`
+- `Plugins/TerrainMakerPlugin/TerrainDataFile.cs`
+- `Plugins/TerrainMakerPlugin/TerrainMakerPlugin.cs`
+- `Plugins/example10-canlogfile.cs`
+- `Plugins/example14-mass.cs`
+- `Plugins/example15-leds.cs`
+- `Plugins/example16-donate.cs`
+- `Plugins/example17-menuremove.cs`
+- `Plugins/example18-externalapi.cs`
+- `Plugins/example19-multiforward.cs`
+- `Plugins/example20-multiplepositions.cs`
+- `Plugins/example21-persistentsimple.cs`
+- `Plugins/example22-payloadconfig.cs`
+- `Plugins/example23-switch.cs`
+- `plugins/Dowding/DowdingPlugin.cs`
+- `plugins/Dowding/DowdingUI.Designer.cs`
+- `plugins/Dowding/DowdingUI.cs`
+- `plugins/FaceMap/FaceMap.cs`
+- `plugins/FaceMap/FaceMapPlugin.cs`
+- `plugins/FaceMap/FaceMapUI.Designer.cs`
+- `plugins/FaceMap/FaceMapUI.cs`
+- `plugins/InitialParamsCalculator.cs`
+- `plugins/Shortcuts/Plugin.cs`
+- `plugins/example-watchbutton.cs`
+- `plugins/example.cs`
+- `plugins/example11-trace.cs`
+- `plugins/example12-forwarding.cs`
+- `plugins/example13-herelink2.cs`
+- `plugins/example2-menu.cs`
+- `plugins/example2.cs`
+- `plugins/example22-fontsize.cs`
+- `plugins/example3-fencedist.cs`
+- `plugins/example3.cs`
+- `plugins/example4-herelink.cs`
+- `plugins/example4.cs`
+- `plugins/example5-latencytracker.cs`
+- `plugins/example5.cs`
+- `plugins/example6-mapicondesc.cs`
+- `plugins/example6.cs`
+- `plugins/example7-canrtcm.cs`
+- `plugins/example7.cs`
+- `plugins/example8-modechange.cs`
+- `plugins/example8.cs`
+- `plugins/example9-hudonoff.cs`
+- `plugins/generator.cs`

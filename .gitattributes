@@ -1,0 +1,2 @@
+# Сохранять поставляемые исходники MAVLink побайтно, включая исходные CRLF.
+/app/vendor/Mavlink/*.cs -text whitespace=-trailing-space,cr-at-eol

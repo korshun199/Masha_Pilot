@@ -1,0 +1,39 @@
+# Локальные исследования, правила владельца и журналы не публикуются.
+/AGENTS.md
+/PROJECT.md
+/ИССЛЕДОВАНИЕ.md
+/docs/build-status.md
+/docs/windows-plugins.md
+/logs/
+/MissionPlanner/
+
+# Результаты сборки, среда разработки и локальные тестовые данные.
+**/bin/
+**/obj/
+.vs/
+__pycache__/
+*.pyc
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.log
+*.param
+*.parm
+*.tlog
+*.bin
+*.hex
+*.elf
+*.dfu
+
+# Секреты и настройки конкретной машины.
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.snk
+*.bak
+*~
